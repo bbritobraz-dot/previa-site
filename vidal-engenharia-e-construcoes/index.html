@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidal Engenharia e Construções | Obras Financiadas e Projetos em Uberlândia - MG</title>
+  <meta name="description" content="Vidal Engenharia e Construções em Uberlândia - MG. Especialista em obras financiadas, construção residencial e projetos complementares. Mais de 10 anos de atuação e nota 5,0 no Google." />
+  <meta name="theme-color" content="#13202C" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #0E1822;
+      --navy-900: #13202C;
+      --navy-800: #1C2F40;
+      --vidal-blue-dark: #1B5A99;
+      --vidal-blue: #257BBF;
+      --vidal-blue-light: #3595DF;
+      --sand-400: #C9A77C;
+      --sand-300: #DEC09A;
+      --sand-100: #F7F1E8;
+      --slate-900: #111922;
+      --slate-700: #3B4958;
+      --slate-500: #64748B;
+      --slate-200: #E2E8F0;
+      --slate-100: #F3F6FA;
+      --white: #FFFFFF;
+      --whatsapp: #16A34A;
+      --whatsapp-dark: #15803D;
+      --radius-xl: 20px;
+      --radius-lg: 15px;
+      --radius-md: 11px;
+      --shadow-sm: 0 4px 16px rgba(19, 32, 44, 0.06);
+      --shadow-md: 0 16px 38px rgba(19, 32, 44, 0.11);
+      --shadow-lg: 0 24px 54px rgba(10, 18, 26, 0.28);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-900);
+      background: var(--slate-100);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .brand-font {
+      font-family: 'Montserrat', sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 70px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+    }
+    .brand svg {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--slate-700);
+    }
+    .nav-links a:hover { color: var(--vidal-blue-dark); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      border-radius: var(--radius-md);
+      padding: 14px 22px;
+      font-size: 0.88rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-wa {
+      background: var(--whatsapp);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.28);
+    }
+    .btn-wa:hover { background: var(--whatsapp-dark); }
+    .btn-blue {
+      background: linear-gradient(135deg, var(--vidal-blue) 0%, var(--vidal-blue-dark) 100%);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(27, 90, 153, 0.28);
+    }
+    .btn-outline-light {
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.14); }
+    .btn-outline-dark {
+      border: 1.5px solid var(--slate-200);
+      color: var(--navy-900);
+      background: var(--white);
+    }
+    .btn-sm { padding: 9px 14px; font-size: 0.78rem; flex-shrink: 0; }
+
+    /* Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(37, 123, 191, 0.26), transparent 45%),
+        radial-gradient(circle at 12% 88%, rgba(201, 167, 124, 0.14), transparent 45%),
+        linear-gradient(160deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 48px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 34px;
+      align-items: center;
+    }
+    .badge-top {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      max-width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(201, 167, 124, 0.4);
+      color: var(--sand-300);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(1.95rem, 4.4vw, 3.05rem);
+      line-height: 1.13;
+      margin: 0 0 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 span {
+      color: var(--sand-300);
+    }
+    .hero p.lead {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.82);
+      margin: 0 0 26px;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .stat-mini strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.25rem;
+      color: var(--sand-300);
+      line-height: 1.15;
+    }
+    .stat-mini span {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    /* Hero Visual */
+    .hero-visual {
+      position: relative;
+    }
+    .hero-photo-frame {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: var(--shadow-lg);
+      background: var(--navy-800);
+    }
+    .hero-photo-frame img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+    .hero-photo-caption {
+      background: rgba(14, 24, 34, 0.92);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .hero-photo-caption strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--white);
+    }
+    .hero-photo-caption span {
+      font-size: 0.76rem;
+      color: var(--sand-300);
+    }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      color: var(--vidal-blue-dark);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.65rem, 3.2vw, 2.3rem);
+      color: var(--navy-900);
+      margin: 0 0 10px;
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--slate-700);
+      font-size: 0.96rem;
+    }
+
+    /* Services Grid */
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+    }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(37, 123, 191, 0.45);
+    }
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(37, 123, 191, 0.10);
+      color: var(--vidal-blue-dark);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+    .service-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+    .service-card p {
+      margin: 0;
+      color: var(--slate-700);
+      font-size: 0.91rem;
+    }
+
+    /* Portfolio / Obras */
+    .portfolio-section {
+      background: var(--white);
+      border-top: 1px solid var(--slate-200);
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .project-card {
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .project-body {
+      padding: 20px 22px 24px;
+    }
+    .project-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--vidal-blue-dark);
+      background: rgba(37, 123, 191, 0.1);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .project-body h3 {
+      margin: 0 0 6px;
+      font-size: 1.04rem;
+      color: var(--navy-900);
+    }
+    .project-body p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--slate-700);
+    }
+
+    /* About Engineer (matches official IG dark card #13202C + #C9A77C) */
+    .engineer-section {
+      background: var(--navy-900);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+    .engineer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+    .engineer-photo-wrap {
+      max-width: 380px;
+      margin: 0 auto;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 2px solid rgba(201, 167, 124, 0.4);
+      box-shadow: var(--shadow-lg);
+    }
+    .engineer-photo-wrap img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .sand-line {
+      width: 48px;
+      height: 4px;
+      background: var(--sand-400);
+      border-radius: 2px;
+      margin: 18px 0;
+    }
+    .engineer-content h2 {
+      font-size: clamp(1.75rem, 3.4vw, 2.45rem);
+      margin: 0 0 6px;
+      line-height: 1.15;
+      font-weight: 800;
+    }
+    .engineer-role {
+      color: var(--sand-400);
+      font-weight: 600;
+      font-size: 0.96rem;
+      margin: 0 0 8px;
+    }
+    .engineer-content p {
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 0.95rem;
+      margin: 0 0 18px;
+    }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 26px;
+      display: grid;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+    .check-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .check-list span {
+      color: var(--sand-400);
+      font-weight: 800;
+    }
+
+    /* Reviews */
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .stars {
+      color: #F59E0B;
+      letter-spacing: 2px;
+      font-size: 0.98rem;
+    }
+    .review-card blockquote {
+      margin: 0;
+      color: var(--slate-700);
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      border-top: 1px solid var(--slate-100);
+      padding-top: 13px;
+    }
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--navy-900);
+      color: var(--sand-300);
+      display: grid;
+      place-items: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+    .reviewer strong { display: block; font-size: 0.88rem; color: var(--navy-900); }
+    .reviewer span { font-size: 0.75rem; color: var(--slate-500); }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+    .info-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .info-row {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--slate-100);
+    }
+    .info-row:first-child { padding-top: 0; }
+    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-row strong { display: block; color: var(--navy-900); font-size: 0.92rem; margin-bottom: 2px; }
+    .info-row span, .info-row a { color: var(--slate-700); font-size: 0.88rem; }
+    .cta-panel {
+      background: linear-gradient(155deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      box-shadow: var(--shadow-md);
+    }
+    .cta-panel h3 {
+      font-size: 1.55rem;
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .cta-panel p { margin: 0; color: rgba(255, 255, 255, 0.82); font-size: 0.92rem; }
+
+    /* Footer */
+    footer {
+      background: var(--navy-950);
+      color: rgba(255, 255, 255, 0.72);
+      padding: 34px 0 92px;
+      font-size: 0.83rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    /* Sticky Mobile CTA */
+    .mobile-sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--slate-200);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+    }
+    .mobile-sticky .btn { width: 100%; }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .brand svg { height: 44px; }
+      .hero { padding: 72px 0 84px; }
+      .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 44px; }
+      .hero-photo-frame img { height: 380px; }
+      .grid-2x2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .engineer-grid { grid-template-columns: 0.85fr 1.15fr; gap: 48px; }
+      .contact-grid { grid-template-columns: 1.08fr 0.92fr; }
+      .footer-inner { flex-direction: row; align-items: center; }
+      footer { padding-bottom: 36px; }
+      .mobile-sticky { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#inicio" class="brand" aria-label="Vidal Engenharia e Construções">
+        <svg viewBox="0 0 320 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vidal Engenharia">
+          <defs>
+            <linearGradient id="vidalBlue" x1="0" y1="0" x2="76" y2="72" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1C5798" />
+              <stop offset="100%" stop-color="#2B8BCE" />
+            </linearGradient>
+          </defs>
+          <!-- Official Vidal Skyline Trapezoid Emblem -->
+          <path d="M4 6H56L76 58V70H4V6Z" fill="url(#vidalBlue)" />
+          <!-- White Skyline Cutouts -->
+          <path d="M17 36L28 29V70H17V36Z" fill="#FFFFFF" />
+          <path d="M29 22L38 16V70H29V22Z" fill="#FFFFFF" />
+          <path d="M40 44L50 38V70H40V44Z" fill="#FFFFFF" />
+          <path d="M53 50L61 45V70H53V50Z" fill="#FFFFFF" />
+          <!-- Bold Geometric VIDAL Wordmark -->
+          <text x="82" y="54" font-family="Montserrat, sans-serif" font-weight="800" font-size="45" letter-spacing="1.5" fill="#5E646B">VIDAL</text>
+          <text x="85" y="70" font-family="Montserrat, sans-serif" font-weight="600" font-size="11" letter-spacing="6.2" fill="#8C939B">ENGENHARIA</text>
+        </svg>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#obras">Obras e Projetos</a>
+        <a href="#engenheiro">Quem Somos</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn-wa btn-sm" href="https://wa.me/5534996705992?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vidal%20Engenharia%20e%20gostaria%20de%20saber%20mais%20sobre%20obras%20e%20projetos." target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.38-5.16-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.05-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.13.66-.08.18-.2.76-.88.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.84 2.07.99.3.15.5.23.58.35.07.13.07.74-.17 1.42Z"/></svg>
+        Orçamento
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-top">
+            <span>★ 5,0 no Google (18 avaliações)</span>
+            <span>·</span>
+            <span>Uberlândia - MG</span>
+          </div>
+          <h1>Construa Sua Casa com <span>Segurança Técnica</span> e Financiamento Facilitado</h1>
+          <p class="lead">
+            Especialistas em <strong>obras financiadas</strong> (aquisição de terreno + construção), execução residencial e projetos complementares com mais de 10 anos de atuação em Uberlândia.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-wa" href="https://wa.me/5534996705992?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vidal%20Engenharia%20e%20quero%20saber%20mais%20sobre%20obras%20financiadas." target="_blank" rel="noopener">
+              Falar com o Engenheiro no WhatsApp
+            </a>
+            <a class="btn btn-outline-light" href="#obras">
+              Ver Obras e Projetos
+            </a>
+          </div>
+          <div class="hero-highlights">
+            <div class="stat-mini">
+              <strong>+10 Anos</strong>
+              <span>De experiência em engenharia</span>
+            </div>
+            <div class="stat-mini">
+              <strong>5,0 ★</strong>
+              <span>Nota máxima no Google</span>
+            </div>
+            <div class="stat-mini">
+              <strong>Chave na Mão</strong>
+              <span>Do projeto ao acabamento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="./projeto-residencial.jpg" alt="Residência contemporânea projetada e acompanhada pela Vidal Engenharia em Uberlândia" />
+            <div class="hero-photo-caption">
+              <div>
+                <strong>Obras Financiadas &amp; Residenciais</strong>
+                <span>Projetos personalizados em Uberlândia e região</span>
+              </div>
+              <a href="https://wa.me/5534996705992?text=Ol%C3%A1!%20Quero%20simular%20minha%20obra%20com%20a%20Vidal%20Engenharia." target="_blank" rel="noopener" style="color: var(--sand-300); font-weight: 700; font-size: 0.82rem; white-space: nowrap;">Simular →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Especialidades</span>
+          <h2>Soluções Completas do Projeto à Entrega das Chaves</h2>
+          <p>Cuidamos de toda a parte burocrática, técnica e construtiva para você construir sem dor de cabeça e dentro do orçamento planejado.</p>
+        </div>
+
+        <div class="grid-2x2">
+          <article class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01"/><path d="M9 13h.01"/><path d="M9 17h.01"/></svg>
+            </div>
+            <h3>Obras Financiadas (Terreno + Construção)</h3>
+            <p>Assessoria completa junto à Caixa e principais bancos: viabilidade, planilhas PCI, cronograma físico-financeiro, medições e liberação de etapas sem burocracia.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6h0"/><path d="M14 6h0a6 6 0 0 1 6 6v3"/></svg>
+            </div>
+            <h3>Execução e Gestão de Obras</h3>
+            <p>Acompanhamento rigoroso em canteiro com responsabilidade técnica (ART/CREA), controle de qualidade estrutural, gestão de materiais e cumprimento de prazos.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3>Projetos Complementares</h3>
+            <p>Desenvolvimento compatibilizado de projetos arquitetônico, estrutural, elétrico e hidrossanitário para evitar retrabalhos e economizar materiais na execução.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+            </div>
+            <h3>Aprovações, Reformas e Regularizações</h3>
+            <p>Aprovação em prefeitura e condomínios, emissão de Habite-se, CND de obra, vistorias técnicas e reformas residenciais e comerciais planejadas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="obras" class="portfolio-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Portfólio e Atuação</span>
+          <h2>Da Planta ao Acabamento com Padrão Vidal</h2>
+          <p>Projetos residenciais modernos e acompanhamento próximo em bairros e condomínios de Uberlândia (como Casa Conceito, Casa MeL e Casa Gávea Sul).</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="project-card">
+            <img src="./projeto-residencial.jpg" alt="Fachada residencial moderna executada pela Vidal Engenharia" />
+            <div class="project-body">
+              <span class="project-tag">Residencial</span>
+              <h3>Casas Térreas e em Condomínio</h3>
+              <p>Fachadas contemporâneas, plantas inteligentes e aproveitamento máximo do lote com foco em valorização patrimonial.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="./obra-execucao.jpg" alt="Obra em execução em Uberlândia com placa de responsabilidade técnica da Vidal Engenharia" />
+            <div class="project-body">
+              <span class="project-tag">Execução Própria</span>
+              <h3>Acompanhamento em Canteiro</h3>
+              <p>Supervisão direta em todas as etapas estruturais, alvenaria, lajes e instalações com responsabilidade técnica registrada.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="./projetos-complementares.jpg" alt="Elaboração de projetos de engenharia e planejamento financeiro de obra" />
+            <div class="project-body">
+              <span class="project-tag">Engenharia &amp; Financiamento</span>
+              <h3>Projetos e Viabilidade Bancária</h3>
+              <p>Dimensionamento preciso e documentação técnica completa para aprovação ágil do seu financiamento habitacional.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engenheiro" class="engineer-section">
+      <div class="container engineer-grid">
+        <div class="engineer-photo-wrap">
+          <img src="./engenheiro-maycow.jpg" alt="Engenheiro Civil Maycow Júnio - Responsável Técnico da Vidal Engenharia e Construções" />
+        </div>
+
+        <div class="engineer-content">
+          <span class="eyebrow" style="color: var(--sand-400);">Quem Está por Trás da Vidal</span>
+          <h2>Maycow Júnio</h2>
+          <div class="engineer-role">Engenheiro Civil · Especialista em Obras Financiadas</div>
+          <div class="sand-line"></div>
+          <p>
+            Com mais de <strong>10 anos de atuação</strong> na construção civil em Uberlândia, lidero cada projeto da <strong>Vidal Engenharia e Construções</strong> com transparência, pontualidade e atenção a cada detalhe.
+          </p>
+          <p>
+            Nosso objetivo é transformar o sonho da construção própria em um processo claro, previsível e seguro — orientando você desde a escolha do financiamento ideal até o momento de girar a chave da sua casa pronta.
+          </p>
+          <ul class="check-list">
+            <li><span>✓</span> Explicação clara de cada etapa técnica e financeira</li>
+            <li><span>✓</span> Proatividade e responsabilidade do início ao fim da obra</li>
+            <li><span>✓</span> Atendimento direto pelo WhatsApp com o engenheiro responsável</li>
+          </ul>
+          <a class="btn btn-wa" href="https://wa.me/5534996705992?text=Ol%C3%A1,%20Maycow!%20Vim%20pelo%20site%20da%20Vidal%20Engenharia%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+            Conversar com o Eng. Maycow no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="avaliacoes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nota Máxima no Google · 5,0 ★ (18 Avaliações)</span>
+          <h2>O Que Nossos Clientes Dizem</h2>
+          <p>Depoimentos reais de clientes que construíram e realizaram projetos com a Vidal Engenharia em Uberlândia.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+              <blockquote style="margin-top: 12px;">
+                “Excelente profissional! Demonstrou competência, responsabilidade e comprometimento durante toda a construção da minha casa. Sempre atencioso, prestativo e cuidadoso em cada detalhe. Recomendo de olhos fechados!”
+              </blockquote>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">MM</div>
+              <div>
+                <strong>Marisa Matos</strong>
+                <span>Avaliação 5 estrelas no Google</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+              <blockquote style="margin-top: 12px;">
+                “Profissional excelente, muito prestativo e pontual. Sempre procura por soluções para resolver os problemas, sendo muito proativo. Sem dúvida nenhuma, valeu muito a pena contratar o seu serviço. Já indiquei para vários amigos!”
+              </blockquote>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">CH</div>
+              <div>
+                <strong>Cláudio Henrique Gonçalves</strong>
+                <span>Avaliação 5 estrelas no Google</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+              <blockquote style="margin-top: 12px;">
+                “Excelente atendimento. Engenheiro muito atencioso, educado e competente. Esclareceu todas as dúvidas e realizou o serviço com qualidade. Recomendo!”
+              </blockquote>
+            </div>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">PM</div>
+              <div>
+                <strong>Paulla Maiah</strong>
+                <span>Avaliação 5 estrelas no Google</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Contato e Localização</span>
+          <h2>Vamos Tirar Seu Projeto do Papel?</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="info-card">
+            <div class="info-row">
+              <div class="icon-box" style="margin:0; width:40px; height:40px; flex-shrink:0;" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Endereço em Uberlândia</strong>
+                <span>R. Delfino José Ferreira, 132 - Res. 01<br />Shopping Park, Uberlândia - MG, 38425-354</span>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="icon-box" style="margin:0; width:40px; height:40px; flex-shrink:0;" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp Direto</strong>
+                <span><a href="https://wa.me/5534996705992" target="_blank" rel="noopener"><strong style="display:inline; color: var(--vidal-blue-dark);">(34) 99670-5992</strong></a> · Atendimento até as 19h</span>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <div class="icon-box" style="margin:0; width:40px; height:40px; flex-shrink:0;" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <strong>Instagram Oficial</strong>
+                <span><a href="https://www.instagram.com/vidalengenhariaeconstrucoes/" target="_blank" rel="noopener">@vidalengenhariaeconstrucoes</a></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-panel">
+            <div>
+              <span class="eyebrow" style="color: var(--sand-300);">Atendimento Rápido</span>
+              <h3>Solicite um Orçamento ou Simulação de Obra Financiada</h3>
+              <p>Clique abaixo para falar direto no WhatsApp da Vidal Engenharia e tirar todas as dúvidas sobre seu terreno, projeto ou construção.</p>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <a class="btn btn-wa" href="https://wa.me/5534996705992?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vidal%20Engenharia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+                Chamar no WhatsApp (34) 99670-5992
+              </a>
+              <a class="btn btn-outline-light" href="https://www.instagram.com/vidalengenhariaeconstrucoes/" target="_blank" rel="noopener">
+                Acompanhar Obras no Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <svg height="36" viewBox="0 0 320 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Vidal Engenharia">
+        <path d="M4 6H56L76 58V70H4V6Z" fill="#257BBF" />
+        <path d="M17 36L28 29V70H17V36Z" fill="#0E1822" />
+        <path d="M29 22L38 16V70H29V22Z" fill="#0E1822" />
+        <path d="M40 44L50 38V70H40V44Z" fill="#0E1822" />
+        <path d="M53 50L61 45V70H53V50Z" fill="#0E1822" />
+        <text x="82" y="54" font-family="Montserrat, sans-serif" font-weight="800" font-size="45" letter-spacing="1.5" fill="#FFFFFF">VIDAL</text>
+        <text x="85" y="70" font-family="Montserrat, sans-serif" font-weight="600" font-size="11" letter-spacing="6.2" fill="#94A3B8">ENGENHARIA</text>
+      </svg>
+      <div>
+        <strong>Vidal Engenharia e Construções</strong> · Eng. Maycow Júnio<br />
+        Uberlândia - MG · (34) 99670-5992
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky">
+    <a class="btn btn-wa" href="https://wa.me/5534996705992?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vidal%20Engenharia%20e%20gostaria%20de%20atendimento." target="_blank" rel="noopener">
+      Falar no WhatsApp · (34) 99670-5992
+    </a>
+  </div>
+</body>
+</html>
