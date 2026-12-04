@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psicóloga Lorena Ramos | CRP 04/85307 — Uberlândia - MG e Online</title>
+  <meta name="description" content="Psicóloga Lorena Ramos (CRP 04/85307) em Uberlândia - MG. Psicoterapia para equilíbrio emocional, autoconhecimento e relações saudáveis. Atendimento presencial no Morada da Colina e online." />
+  <meta name="theme-color" content="#2E4237" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FAF6F0;
+      --bg-sand: #F2EAE0;
+      --bg-card: #FFFFFF;
+      --sage-900: #213229;
+      --sage-800: #2E4237;
+      --sage-700: #3E5849;
+      --sage-100: #E8EFEA;
+      --clay-600: #8E5B4C;
+      --clay-500: #A87363;
+      --clay-200: #E6D3CA;
+      --ink-900: #231F1D;
+      --ink-700: #4A423D;
+      --ink-500: #756B64;
+      --border: #E6DDD2;
+      --wa: #1F7A4D;
+      --wa-hover: #18623D;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 14px 36px rgba(35, 31, 29, 0.06);
+      --shadow-card: 0 22px 50px rgba(33, 50, 41, 0.10);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink-900);
+      background: var(--bg-cream);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.01em;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 246, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 72px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--sage-800);
+      color: var(--bg-cream);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(46, 66, 55, 0.18);
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--sage-900);
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--clay-600);
+    }
+    .nav {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink-700);
+    }
+    .nav a:hover { color: var(--sage-800); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 14px 24px;
+      border-radius: 999px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--sage-800);
+      color: #FFFFFF;
+      box-shadow: 0 12px 26px rgba(46, 66, 55, 0.22);
+    }
+    .btn-primary:hover { background: var(--sage-900); }
+    .btn-outline {
+      background: transparent;
+      color: var(--sage-800);
+      border: 1.5px solid var(--sage-800);
+    }
+    .btn-outline:hover { background: var(--sage-100); }
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 0.83rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 64px;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      gap: 36px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--sage-100);
+      color: var(--sage-800);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2.25rem, 5vw, 3.55rem);
+      line-height: 1.08;
+      font-weight: 700;
+      color: var(--sage-900);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--clay-600);
+      font-weight: 600;
+    }
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--ink-700);
+      margin: 0 0 26px;
+      max-width: 540px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--ink-700);
+    }
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+    }
+    .stars { color: #D49A2A; letter-spacing: 1px; }
+
+    .hero-media {
+      position: relative;
+      max-width: 440px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .portrait-frame {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--bg-sand);
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 4 / 5;
+      border: 6px solid #FFFFFF;
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .floating-badge {
+      position: absolute;
+      bottom: -14px;
+      left: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .floating-badge strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--sage-900);
+    }
+    .floating-badge span {
+      font-size: 0.78rem;
+      color: var(--ink-500);
+    }
+
+    /* Section base */
+    .section {
+      padding: 68px 0;
+    }
+    .section-sand {
+      background: var(--bg-sand);
+    }
+    .section-dark {
+      background: var(--sage-900);
+      color: var(--bg-cream);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--clay-600);
+      margin-bottom: 8px;
+    }
+    .section-dark .eyebrow { color: var(--clay-200); }
+    .section-title {
+      margin: 0 0 12px;
+      font-size: clamp(1.85rem, 3.8vw, 2.7rem);
+      line-height: 1.14;
+      color: var(--sage-900);
+    }
+    .section-dark .section-title { color: #FFFFFF; }
+    .section-sub {
+      margin: 0;
+      color: var(--ink-700);
+      max-width: 620px;
+      font-size: 0.98rem;
+    }
+    .section-dark .section-sub { color: #D4DDD7; }
+
+    /* Pillars */
+    .cards-grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 34px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
+    }
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--sage-100);
+      color: var(--sage-800);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.45rem;
+      color: var(--sage-900);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--ink-700);
+    }
+
+    /* About / Consultorio split */
+    .split {
+      display: grid;
+      gap: 36px;
+      align-items: center;
+    }
+    .office-photo {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 6px solid #FFFFFF;
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 4 / 3;
+    }
+    .office-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0 28px;
+      display: grid;
+      gap: 12px;
+    }
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      font-size: 0.94rem;
+      color: var(--ink-700);
+    }
+    .check-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--sage-800);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 0.72rem;
+    }
+
+    /* Modalidades */
+    .mode-grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .mode-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+    }
+    .mode-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+      color: #FFFFFF;
+    }
+    .mode-card p {
+      margin: 0 0 16px;
+      color: #D7E1DA;
+      font-size: 0.93rem;
+    }
+    .mode-tag {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(230, 211, 202, 0.16);
+      color: var(--clay-200);
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .review-quote {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--ink-700);
+      font-style: italic;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+    .review-author strong { color: var(--sage-900); }
+    .google-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-500);
+    }
+
+    /* FAQ */
+    .faq-list {
+      margin-top: 28px;
+      display: grid;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--sage-900);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: '+';
+      font-size: 1.25rem;
+      color: var(--clay-600);
+      font-weight: 500;
+    }
+    details.faq-item[open] summary::after { content: '–'; }
+    details.faq-item p {
+      margin: 12px 0 0;
+      font-size: 0.91rem;
+      color: var(--ink-700);
+    }
+
+    /* Location & Hours */
+    .info-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      gap: 26px;
+    }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .hours-table td {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      color: var(--ink-700);
+    }
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--sage-900);
+    }
+    .hours-table tr:last-child td { border-bottom: none; }
+
+    /* Footer */
+    .footer {
+      background: #1A2720;
+      color: #CBD6CF;
+      padding: 40px 0 88px;
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .footer a:hover { color: #FFFFFF; }
+
+    /* Mobile Floating CTA */
+    .mobile-dock {
+      position: fixed;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      z-index: 45;
+      display: flex;
+    }
+    .mobile-dock .btn {
+      width: 100%;
+      box-shadow: 0 14px 30px rgba(33, 50, 41, 0.34);
+    }
+
+    @media (min-width: 768px) {
+      .nav { display: flex; }
+      .hero { padding: 64px 0 84px; }
+      .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 48px; }
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+      .split { grid-template-columns: 1fr 1fr; gap: 48px; }
+      .mode-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .info-box { grid-template-columns: 1fr 1fr; padding: 38px; }
+      .footer { padding: 44px 0; }
+      .footer-inner { flex-direction: row; align-items: center; justify-content: space-between; }
+      .mobile-dock { display: none; }
+    }
+    @media (min-width: 1024px) {
+      .cards-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Psicóloga Lorena Ramos">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Lorena Ramos</span>
+          <span class="brand-sub">Psicóloga • CRP 04/85307</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#como-ajudo">Atuação</a>
+        <a href="#consultorio">Consultório</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#contato">Localização</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Gostaria%20de%20saber%20mais%20sobre%20hor%C3%A1rios%20para%20terapia." target="_blank" rel="noopener">
+        Agendar consulta
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill">
+            <span>🍃</span>
+            <span>CRP 04/85307 • Morada da Colina, Uberlândia - MG</span>
+          </span>
+          <h1>Um espaço seguro para construir <em>equilíbrio emocional</em> e relações mais leves.</h1>
+          <p class="hero-lead">
+            Psicoterapia acolhedora e humana para quem busca autoconhecimento, fortalecimento emocional e clareza para lidar com suas escolhas — com atendimento presencial em Uberlândia e online.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">
+              Conversar pelo WhatsApp
+            </a>
+            <a class="btn btn-outline" href="#como-ajudo">
+              Como funciona a terapia
+            </a>
+          </div>
+          <div class="trust-strip">
+            <div class="trust-item">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span>Nota 5,0 no Google</span>
+            </div>
+            <div class="trust-item">
+              <span>📍 Presencial (Uberlândia) &amp; Online</span>
+            </div>
+            <div class="trust-item">
+              <span>🕘 Horários até 21h e aos sábados</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <img src="img/lorena-ramos.jpg" alt="Psicóloga Lorena Ramos em seu consultório em Uberlândia" />
+          </div>
+          <div class="floating-badge">
+            <div>
+              <strong>Psicóloga Lorena Ramos</strong>
+              <span>Atendimento clínico adulto • CRP 04/85307</span>
+            </div>
+            <span class="stars" aria-label="5 estrelas">5,0 ★</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-ajudo" class="section section-sand">
+      <div class="container">
+        <span class="eyebrow">Cuidado em saúde mental</span>
+        <h2 class="section-title">Como o processo terapêutico pode te ajudar</h2>
+        <p class="section-sub">
+          Cada sessão é conduzida com escuta ativa, empatia e respeito à sua história, para que você compreenda o que sente e construa caminhos mais saudáveis no seu ritmo.
+        </p>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+            </div>
+            <h3>Equilíbrio emocional</h3>
+            <p>Manejo da ansiedade, sobrecarga emocional e esgotamento da rotina para recuperar leveza e presença no dia a dia.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v18M5 10l7-7 7 7"/></svg>
+            </div>
+            <h3>Autoconhecimento</h3>
+            <p>Compreender padrões repetitivos, crenças e necessidades pessoais para tomar decisões mais conscientes.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Relações saudáveis</h3>
+            <p>Fortalecimento de limites, comunicação afetiva e construção de vínculos familiares, amorosos e profissionais mais seguros.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Ressignificação</h3>
+            <p>Um ambiente acolhedor e livre de julgamentos para elaborar vivências difíceis e se reconectar consigo mesmo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="consultorio" class="section">
+      <div class="container split">
+        <div class="office-photo">
+          <img src="img/consultorio.jpg" alt="Consultório acolhedor da Psicóloga Lorena Ramos no bairro Morada da Colina em Uberlândia" />
+        </div>
+        <div>
+          <span class="eyebrow">Acolhimento presencial em Uberlândia</span>
+          <h2 class="section-title">Um consultório pensado para você se sentir à vontade</h2>
+          <p class="section-sub">
+            Localizado no bairro <strong>Morada da Colina</strong>, o espaço oferece tranquilidade, privacidade e comodidade desde a chegada — com fácil acesso e bom estacionamento.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="check-dot">✓</span>
+              <span><strong>Ambiente reservado e silencioso:</strong> estrutura confortável e acolhedora para conversar com tranquilidade.</span>
+            </li>
+            <li>
+              <span class="check-dot">✓</span>
+              <span><strong>Horários flexíveis:</strong> atendimento de segunda a sexta até as 21h e aos sábados até as 17h.</span>
+            </li>
+            <li>
+              <span class="check-dot">✓</span>
+              <span><strong>Atendimento direto e sem burocracia:</strong> agendamento rápido diretamente pelo WhatsApp.</span>
+            </li>
+          </ul>
+          <a class="btn btn-primary" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Gostaria%20de%20consultar%20disponibilidade%20de%20hor%C3%A1rios." target="_blank" rel="noopener">
+            Verificar horários disponíveis
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container">
+        <span class="eyebrow">Modalidades de atendimento</span>
+        <h2 class="section-title">Escolha o formato ideal para a sua rotina</h2>
+        <p class="section-sub">
+          O mesmo cuidado ético, sigilo profissional e atenção individualizada tanto no consultório quanto no formato online.
+        </p>
+
+        <div class="mode-grid">
+          <div class="mode-card">
+            <span class="mode-tag">Uberlândia - MG</span>
+            <h3>Terapia Presencial</h3>
+            <p>Atendimento individual na Rua Maria da Conceição de Andrade, 324 — Morada da Colina. Ideal para quem prefere o encontro presencial fora da rotina de casa.</p>
+            <a class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.45);" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Tenho%20interesse%20em%20atendimento%20presencial%20em%20Uberl%C3%A2ndia." target="_blank" rel="noopener">
+              Agendar presencial →
+            </a>
+          </div>
+          <div class="mode-card">
+            <span class="mode-tag">Brasil e Exterior</span>
+            <h3>Terapia Online</h3>
+            <p>Sessões por videochamada em ambiente seguro e sigiloso, com praticidade para encaixar o cuidado emocional na sua agenda de onde você estiver.</p>
+            <a class="btn btn-outline" style="color:#fff; border-color:rgba(255,255,255,0.45);" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Tenho%20interesse%20em%20atendimento%20online." target="_blank" rel="noopener">
+              Agendar online →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section section-sand">
+      <div class="container">
+        <span class="eyebrow">Avaliações reais no Google</span>
+        <h2 class="section-title">Nota máxima (5,0 ★) de quem já vivenciou o atendimento</h2>
+        <p class="section-sub">
+          Relatos públicos compartilhados por pacientes no perfil oficial do Google Meu Negócio em Uberlândia.
+        </p>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-quote">
+              “Excelente profissional, ideal pra quem busca se reencontrar consigo mesmo, ressignificar suas dores e viver uma vida mais leve. Profissional muito humana, tem grande empatia com os pacientes, nos fazendo sentir bem e confortável para falar.”
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Sabrina Monteiro</strong>
+                <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              </div>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              “Ótimo ambiente, agradável e local acessível com bom estacionamento! Profissional muito acolhedora. Super indico!”
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Rodrigo Guerra</strong>
+                <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              </div>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              “A melhor de Uberlândia! Indico de olhos fechados.”
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Luana Oliveira</strong>
+                <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              </div>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-quote">
+              “Excelente psicóloga, recomendo.”
+            </p>
+            <div class="review-author">
+              <div>
+                <strong>Antony Samuel</strong>
+                <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              </div>
+              <span class="google-badge">Avaliação Google</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 820px;">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2 class="section-title">Perguntas comuns antes da primeira sessão</h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Como funciona o primeiro atendimento?</summary>
+            <p>Na primeira sessão conversamos sobre o que trouxe você até a terapia, suas expectativas e sua rotina atual. É um momento inicial de acolhimento para nos conhecermos e alinharmos a frequência das sessões.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Qual a diferença entre atendimento presencial e online?</summary>
+            <p>Ambos oferecem a mesma escuta clínica, duração e sigilo ético previsto pelo Código de Ética da Psicologia. Você escolhe entre o consultório no Morada da Colina ou a videochamada.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Há horários no período da noite ou aos sábados?</summary>
+            <p>Sim! O consultório atende de segunda a sexta-feira das 09:00 às 21:00 e aos sábados das 09:00 às 17:00, facilitando para quem trabalha em horário comercial.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como faço para agendar ou tirar uma dúvida?</summary>
+            <p>Basta clicar em qualquer botão de WhatsApp nesta página para falar diretamente com a Psicóloga Lorena Ramos pelo número (34) 99941-9915.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section section-sand">
+      <div class="container">
+        <div class="info-box">
+          <div>
+            <span class="eyebrow">Localização &amp; Contato</span>
+            <h2 class="section-title" style="font-size: 2.1rem;">Vamos dar o primeiro passo?</h2>
+            <p style="color: var(--ink-700); margin: 0 0 18px;">
+              <strong>Consultório:</strong><br />
+              R. Maria da Conceição de Andrade, 324<br />
+              Morada da Colina, Uberlândia - MG, CEP 38411-336
+            </p>
+            <p style="color: var(--ink-700); margin: 0 0 22px;">
+              <strong>WhatsApp:</strong> (34) 99941-9915<br />
+              <strong>Instagram:</strong> <a href="https://www.instagram.com/psicologa_lorenaramos/" target="_blank" rel="noopener" style="color: var(--clay-600); font-weight: 600;">@psicologa_lorenaramos</a>
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a class="btn btn-primary" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">
+                Chamar no WhatsApp
+              </a>
+              <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=R.+Maria+da+Concei%C3%A7%C3%A3o+de+Andrade,+324+-+Morada+da+Colina,+Uberl%C3%A2ndia+-+MG" target="_blank" rel="noopener">
+                Abrir no Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">Horário de atendimento</span>
+            <h3 style="margin: 0 0 14px; font-size: 1.6rem; color: var(--sage-900);">Agenda semanal</h3>
+            <table class="hours-table" aria-label="Horários de atendimento">
+              <tr><td>Segunda-feira</td><td>09:00 – 21:00</td></tr>
+              <tr><td>Terça-feira</td><td>09:00 – 21:00</td></tr>
+              <tr><td>Quarta-feira</td><td>09:00 – 21:00</td></tr>
+              <tr><td>Quinta-feira</td><td>09:00 – 21:00</td></tr>
+              <tr><td>Sexta-feira</td><td>09:00 – 21:00</td></tr>
+              <tr><td>Sábado</td><td>09:00 – 17:00</td></tr>
+              <tr><td>Domingo</td><td>Fechado</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">Psicóloga Lorena Ramos • CRP 04/85307</strong><br />
+        <span>Atendimento psicológico presencial no Morada da Colina, Uberlândia - MG e online.</span>
+      </div>
+      <div style="display:flex; gap:18px;">
+        <a href="https://www.instagram.com/psicologa_lorenaramos/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/5534999419915" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock">
+    <a class="btn btn-primary" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">
+      Agendar pelo WhatsApp
+    </a>
+  </div>
+</body>
+</html>
