@@ -224,18 +224,38 @@
     }
     .portrait-frame {
       position: relative;
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      background: var(--bg-sand);
-      box-shadow: var(--shadow-card);
       aspect-ratio: 4 / 5;
-      border: 6px solid #FFFFFF;
+      isolation: isolate;
+    }
+    .portrait-frame::before {
+      content: "";
+      position: absolute;
+      inset: 9% 4% 0;
+      border-radius: 999px 999px var(--radius-xl) var(--radius-xl);
+      background: linear-gradient(165deg, #EADBCB 0%, #D9C2AE 55%, #C7A78F 100%);
+      box-shadow: var(--shadow-card);
+      z-index: -1;
+    }
+    .portrait-frame::after {
+      content: "";
+      position: absolute;
+      width: 34%;
+      aspect-ratio: 1;
+      top: 2%;
+      right: -2%;
+      border-radius: 50%;
+      background: var(--sage-100);
+      z-index: -2;
     }
     .portrait-frame img {
-      width: 100%;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
       height: 100%;
-      object-fit: cover;
-      object-position: center top;
+      width: auto;
+      max-width: none;
+      filter: drop-shadow(0 18px 24px rgba(35, 31, 29, 0.16));
     }
     .floating-badge {
       position: absolute;
@@ -547,6 +567,13 @@
       box-shadow: 0 14px 30px rgba(33, 50, 41, 0.34);
     }
 
+    @media (max-width: 767px) {
+      .hero { padding-top: 24px; }
+      .hero-media { order: -1; max-width: 300px; margin-bottom: 18px; }
+      .header .btn-sm { padding: 9px 14px; font-size: 0.78rem; white-space: nowrap; }
+      .brand-sub { font-size: 0.64rem; }
+    }
+    .floating-badge .stars { white-space: nowrap; }
     @media (min-width: 768px) {
       .nav { display: flex; }
       .hero { padding: 64px 0 84px; }
@@ -604,7 +631,7 @@
           </span>
           <h1>Um espaço seguro para construir <em>equilíbrio emocional</em> e relações mais leves.</h1>
           <p class="hero-lead">
-            Psicoterapia acolhedora e humana para quem busca autoconhecimento, fortalecimento emocional e clareza para lidar com suas escolhas — com atendimento presencial em Uberlândia e online.
+            Psicoterapia acolhedora e humana, com base na Terapia Cognitivo-Comportamental (TCC), para quem busca autoconhecimento, fortalecimento emocional e clareza para lidar com suas escolhas — com atendimento presencial em Uberlândia e online.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/5534999419915?text=Ol%C3%A1%2C%20Lorena!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener">
@@ -630,7 +657,7 @@
 
         <div class="hero-media">
           <div class="portrait-frame">
-            <img src="img/lorena-ramos.jpg" alt="Psicóloga Lorena Ramos em seu consultório em Uberlândia" />
+            <img src="img/lorena-recorte.webp" alt="Psicóloga Lorena Ramos" width="520" height="1080" fetchpriority="high" />
           </div>
           <div class="floating-badge">
             <div>
@@ -690,7 +717,7 @@
     <section id="consultorio" class="section">
       <div class="container split">
         <div class="office-photo">
-          <img src="img/consultorio.jpg" alt="Consultório acolhedor da Psicóloga Lorena Ramos no bairro Morada da Colina em Uberlândia" />
+          <img src="img/consultorio-real.jpg" alt="Psicóloga Lorena Ramos no consultório no bairro Morada da Colina em Uberlândia" loading="lazy" />
         </div>
         <div>
           <span class="eyebrow">Acolhimento presencial em Uberlândia</span>
