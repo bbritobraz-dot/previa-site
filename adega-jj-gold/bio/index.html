@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adega JJ Gold Hookah · Links</title>
+<meta name="description" content="Adega JJ Gold Hookah, Vila Portes, Foz do Iguaçu. WhatsApp, como chegar, agenda de eventos e horário.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070605">
+<link rel="icon" href="../ig/p0.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070605;--card:#13100b;--line:#2b2417;--ouro:#e7b53c;--ouro2:#f9dc7a;--tx:#f5efe2;--mut:#a89e8a;
+  --grad:linear-gradient(135deg,#fff1b8 0%,#f2c94c 28%,#c8901f 60%,#ffe08a 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--bg);color:var(--tx);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(231,181,60,.12),transparent 70%)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.col{width:min(480px,100%);margin:0 auto;padding:0 16px 120px}
+.ouro{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cinzel{font-family:Cinzel,serif}
+h2{font-family:Cinzel,serif;font-size:1.25rem;margin:0 0 .9rem;display:flex;align-items:center;gap:.6rem}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(231,181,60,.5),transparent)}
+section{margin-top:2.2rem}
+
+/* hero */
+.hero{position:relative;margin:0 -16px;aspect-ratio:4/5;overflow:hidden;border-radius:0 0 28px 28px}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.4s ease,transform 7s ease;transform:scale(1.08)}
+.hero .slide.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,5,.35) 0%,transparent 30%,rgba(7,6,5,.2) 55%,var(--bg) 100%)}
+.pontos{position:absolute;top:14px;left:16px;right:16px;display:flex;gap:5px;z-index:3}
+.pontos i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}
+.pontos i b{display:block;height:100%;width:0;background:var(--ouro2)}
+.pontos i.on b{animation:enche 5s linear forwards}
+.pontos i.feito b{width:100%}
+@keyframes enche{to{width:100%}}
+.topo{position:relative;z-index:3;margin-top:-92px;text-align:center}
+.logo{width:112px;height:112px;border-radius:50%;margin:0 auto;box-shadow:0 0 0 3px var(--bg),0 0 0 4px rgba(231,181,60,.7),0 0 50px rgba(231,181,60,.45)}
+.topo h1{font-family:Cinzel,serif;font-weight:900;font-size:2.1rem;letter-spacing:.02em;margin-top:.8rem;line-height:1}
+.topo .sub{font-size:.72rem;letter-spacing:.42em;color:var(--ouro2);margin-top:.55rem}
+.selos{display:flex;justify-content:center;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.selo{display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;padding:.4rem .8rem;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.selo i{width:8px;height:8px;border-radius:50%;background:#8a8170}
+.selo.aberto i{background:#3ddc84;animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,132,.6)}70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.selo .est{color:var(--ouro);letter-spacing:1px}
+
+/* botões */
+.botoes{display:flex;flex-direction:column;gap:.7rem;margin-top:1.6rem}
+.bt{position:relative;display:flex;align-items:center;gap:.95rem;padding:1rem 1.1rem;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:.25s;overflow:hidden}
+.bt:active{transform:scale(.98)}
+.bt .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(231,181,60,.1);flex:none}
+.bt .ic svg{width:24px;height:24px;stroke:var(--ouro);fill:none}
+.bt b{display:block;font-size:1.02rem;font-weight:600}
+.bt small{color:var(--mut);font-size:.84rem}
+.bt .seta{margin-left:auto;color:var(--ouro);font-size:1.2rem}
+.bt.pri{background:var(--grad);border:0;color:#1a1205;box-shadow:0 12px 40px -12px rgba(231,181,60,.8)}
+.bt.pri .ic{background:rgba(0,0,0,.12)}
+.bt.pri .ic svg{stroke:none;fill:#1a1205}
+.bt.pri small{color:#4a3710}
+.bt.pri .seta{color:#1a1205}
+.bt.pri::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{0%,55%{left:-60%}100%{left:130%}}
+
+/* hoje tem */
+.hoje{background:linear-gradient(180deg,#17120a,#0e0b07);border:1px solid rgba(231,181,60,.3);border-radius:22px;padding:1.3rem}
+.hoje p{color:var(--mut);font-size:.9rem;margin-bottom:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chips button{font:500 .9rem Outfit;color:var(--tx);background:#0a0806;border:1px solid var(--line);padding:.6rem .9rem;border-radius:999px;cursor:pointer;transition:.2s}
+.chips button.on{background:var(--ouro);border-color:var(--ouro);color:#1a1205}
+.hoje .enviar{margin-top:1rem;width:100%;border:0;cursor:pointer;font:600 1rem Outfit;padding:.95rem;border-radius:14px;background:var(--grad);color:#1a1205;opacity:.45;pointer-events:none;transition:.25s}
+.hoje .enviar.ok{opacity:1;pointer-events:auto}
+
+/* números */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.9rem .5rem;text-align:center}
+.nums b{font-family:Cinzel;font-size:1.35rem;display:block}
+.nums small{color:var(--mut);font-size:.74rem;line-height:1.2;display:block;margin-top:.15rem}
+
+/* eventos */
+.rail{display:flex;gap:.7rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px .4rem;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail a{flex:0 0 64%;scroll-snap-align:start;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;background:#000}
+.rail img{width:100%;height:100%;object-fit:cover}
+.mais{display:block;text-align:center;margin-top:.8rem;color:var(--ouro2);font-size:.92rem;font-weight:500}
+
+/* avaliações */
+.avs{display:flex;flex-direction:column;gap:.6rem}
+.av{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem}
+.av .est{color:var(--ouro);letter-spacing:2px;font-size:.85rem}
+.av p{font-size:.95rem;font-weight:300;color:#e6dcc8;margin:.35rem 0 .45rem}
+.av small{color:var(--mut);font-size:.8rem}
+
+/* onde */
+.onde{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.onde iframe{width:100%;height:200px;border:0;display:block;filter:invert(.92) hue-rotate(180deg) saturate(.6)}
+.onde .txt{padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.onde .txt b{font-family:Cinzel}
+.onde .txt span{color:var(--mut);font-size:.92rem}
+.onde .rota{margin:0 1.2rem 1.2rem;display:block;text-align:center;padding:.85rem;border-radius:14px;border:1px solid rgba(231,181,60,.45);color:var(--ouro2);font-weight:600}
+
+.aviso{text-align:center;color:#7d7462;font-size:.76rem;margin-top:2rem;line-height:1.5}
+.cred{text-align:center;color:#5d564a;font-size:.72rem;margin-top:.8rem}
+
+/* dock */
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;width:min(448px,calc(100% - 24px));display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:6px;border-radius:20px;background:rgba(19,16,11,.85);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.dock a{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.55rem 0;border-radius:14px;font-size:.74rem;color:#d9cfbb}
+.dock a svg{width:22px;height:22px;stroke:var(--ouro);fill:none}
+.dock a.z{background:#25d366;color:#fff}
+.dock a.z svg{fill:#fff;stroke:none}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main class="col">
+
+  <div class="hero" id="hero">
+    <div class="slide on" style="background-image:url(../ig/g1.jpg)"></div>
+    <div class="slide" style="background-image:url(../ig/g0.jpg);background-position:center 25%"></div>
+    <div class="slide" style="background-image:url(../ig/p4.jpg);background-position:center 30%"></div>
+    <div class="pontos" id="pontos"><i class="on"><b></b></i><i><b></b></i><i><b></b></i></div>
+  </div>
+
+  <div class="topo">
+    <img class="logo" src="../ig/p0.jpg" alt="Logo Adega JJ Gold Hookah">
+    <h1 class="ouro">ADEGA JJ GOLD</h1>
+    <div class="sub">ADEGA · TABACARIA · LOUNGE</div>
+    <div class="selos">
+      <span class="selo" id="status"><i></i><span>Seg. a sáb. · 13h às 5h</span></span>
+      <span class="selo"><span class="est">★★★★★</span> 5,0 no Google</span>
+    </div>
+  </div>
+
+  <div class="botoes">
+    <a class="bt pri" data-zap="Opa! Vim pelo Instagram da JJ Gold.">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span>
+      <span><b>Chamar no WhatsApp</b><small>(45) 99902-6681</small></span><span class="seta">→</span>
+    </a>
+    <a class="bt" href="https://www.google.com/maps/dir/?api=1&destination=-25.5030768,-54.5900079" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <span><b>Como chegar</b><small>R. Vicente de Carvalho, 829 · Vila Portes</small></span><span class="seta">→</span>
+    </a>
+    <a class="bt" href="#eventos">
+      <span class="ic"><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <span><b>Eventos e shows</b><small>MCs, DJs e noites VIP</small></span><span class="seta">→</span>
+    </a>
+    <a class="bt" href="../" target="_blank">
+      <span class="ic"><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <span><b>Conheça a casa</b><small>Nosso site completo</small></span><span class="seta">→</span>
+    </a>
+  </div>
+
+  <section class="rv">
+    <h2 class="ouro">Hoje tem?</h2>
+    <div class="hoje">
+      <p>Escolha o que você quer saber e já manda pra gente no WhatsApp:</p>
+      <div class="chips" id="chips">
+        <button data-t="qual é o evento de hoje">Evento de hoje</button>
+        <button data-t="o horário VIP">Horário VIP</button>
+        <button data-t="o narguilé">Narguilé</button>
+        <button data-t="as bebidas e combos">Bebidas e combos</button>
+        <button data-t="como funciona pra ir com um grupo grande">Vou com a galera</button>
+      </div>
+      <button class="enviar" id="enviar">Perguntar no WhatsApp</button>
+    </div>
+  </section>
+
+  <section class="rv">
+    <div class="nums">
+      <div><b class="ouro">5,0</b><small>nota no Google</small></div>
+      <div><b class="ouro">5h</b><small>aberto até de madrugada</small></div>
+      <div><b class="ouro">1,8 mil</b><small>no Instagram</small></div>
+    </div>
+  </section>
+
+  <section id="eventos" class="rv">
+    <h2 class="ouro">Noites JJ Gold</h2>
+    <div class="rail">
+      <a href="https://www.instagram.com/adegajj77/" target="_blank" rel="noopener"><img src="../ig/p4.jpg" alt="MC Murilo MT na JJ Gold" loading="lazy"></a>
+      <a href="https://www.instagram.com/adegajj77/" target="_blank" rel="noopener"><img src="../ig/p2.jpg" alt="MC Murilo MT, DJ Dyow e DJ LK" loading="lazy"></a>
+      <a href="https://www.instagram.com/adegajj77/" target="_blank" rel="noopener"><img src="../ig/p1.jpg" alt="Noite na JJ Gold" loading="lazy"></a>
+    </div>
+    <a class="mais" href="https://www.instagram.com/adegajj77/" target="_blank" rel="noopener">A agenda nova sai primeiro no @adegajj77 →</a>
+  </section>
+
+  <section class="rv">
+    <h2 class="ouro">Quem foi, aprovou</h2>
+    <div class="avs">
+      <div class="av"><span class="est">★★★★★</span><p>"Uma das melhores adegas que já fui! Atendimento espetacular, cervejas geladíssimas, drinks maravilhosos."</p><small>Fabiana · Google</small></div>
+      <div class="av"><span class="est">★★★★★</span><p>"Atendimento nota 10. Ambiente muito limpo, local de estacionar sem problema, banheiros top."</p><small>Bola Santa · Google</small></div>
+      <div class="av"><span class="est">★★★★★</span><p>"Muito top. Melhor adega de Foz."</p><small>Avaliação no Google</small></div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2 class="ouro">Onde estamos</h2>
+    <div class="onde">
+      <iframe loading="lazy" title="Mapa Adega JJ Gold" src="https://maps.google.com/maps?q=-25.5030768,-54.5900079&z=16&output=embed"></iframe>
+      <div class="txt"><b>R. Vicente de Carvalho, 829</b><span>Vila Portes (Jardim Jupira) · Foz do Iguaçu - PR</span><span>Segunda a sábado · 13h às 5h</span></div>
+      <a class="rota" href="https://www.google.com/maps/dir/?api=1&destination=-25.5030768,-54.5900079" target="_blank" rel="noopener">Abrir rota no GPS</a>
+    </div>
+  </section>
+
+  <p class="aviso">Proibida a venda de bebidas alcoólicas e produtos de tabacaria para menores de 18 anos.<br>Se beber, não dirija.</p>
+</main>
+
+<nav class="dock">
+  <a href="https://www.instagram.com/adegajj77/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+  <a class="z" data-zap="Opa! Vim pelo Instagram da JJ Gold."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=-25.5030768,-54.5900079" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Rota</a>
+</nav>
+
+<script>
+const ZAP = '5545999026681';
+const link = t => 'https://wa.me/' + ZAP + '?text=' + encodeURIComponent(t);
+document.querySelectorAll('[data-zap]').forEach(a => { a.href = link(a.dataset.zap); a.target = '_blank'; a.rel = 'noopener'; });
+
+// slideshow do topo
+const slides = [...document.querySelectorAll('#hero .slide')], pts = [...document.querySelectorAll('#pontos i')];
+let k = 0;
+setInterval(() => {
+  slides[k].classList.remove('on'); pts[k].classList.remove('on'); pts[k].classList.add('feito');
+  k = (k + 1) % slides.length;
+  if (k === 0) pts.forEach(p => p.classList.remove('feito'));
+  slides[k].classList.add('on'); pts[k].classList.add('on');
+}, 5000);
+
+// aberto agora? seg-sáb 13h–5h
+(function () {
+  const a = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+  const d = a.getDay(), h = a.getHours();
+  const aberto = (d >= 1 && d <= 6 && h >= 13) || ((d >= 2 || d === 0) && h < 5);
+  const el = document.getElementById('status');
+  if (aberto) { el.classList.add('aberto'); el.lastElementChild.textContent = 'Aberto agora · até 5h'; }
+  else el.lastElementChild.textContent = (d >= 1 && d <= 6 && h < 13) ? 'Abre hoje às 13h' : 'Abre segunda às 13h';
+})();
+
+// hoje tem?
+const esc = new Set(), env = document.getElementById('enviar');
+document.getElementById('chips').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  b.classList.toggle('on'); esc.has(b.dataset.t) ? esc.delete(b.dataset.t) : esc.add(b.dataset.t);
+  env.classList.toggle('ok', esc.size > 0);
+});
+env.onclick = () => {
+  const l = [...esc]; const txt = 'Opa! Vim pelo Instagram da JJ Gold. Queria saber ' + (l.length > 1 ? l.slice(0, -1).join(', ') + ' e ' + l.at(-1) : l[0]) + '.';
+  window.open(link(txt), '_blank');
+};
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .1 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
