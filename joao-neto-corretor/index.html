@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"RealEstateAgent","name":"João Neto Corretor de Imóveis","telephone":"+55 34 99962-2714","areaServed":"Uberlândia - MG","address":{"@type":"PostalAddress","addressLocality":"Uberlândia","addressRegion":"MG","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"33"}}
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"João Neto Corretor de Imóveis","identifier":"CRECI-MG 40.860","sameAs":["https://www.instagram.com/joaonetocorretor/"],"telephone":"+55 34 99962-2714","areaServed":"Uberlândia - MG","address":{"@type":"PostalAddress","addressLocality":"Uberlândia","addressRegion":"MG","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"33"}}
 </script>
 <style>
 :root{
@@ -50,7 +50,7 @@ header.solido{background:rgba(11,13,12,.92);backdrop-filter:blur(12px);border-bo
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 70px;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url(img/9.jpg) center/cover;transform:scale(1.06);animation:zoom 18s ease-out forwards}
+.hero-bg{position:absolute;inset:0;background:url(fotos/9.jpg) center/cover;transform:scale(1.06);animation:zoom 18s ease-out forwards}
 @keyframes zoom{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,12,.55) 0%,rgba(11,13,12,.35) 35%,rgba(11,13,12,.95) 88%,var(--bg) 100%)}
 .hero .wrap{position:relative;z-index:2}
@@ -145,10 +145,11 @@ section{padding:96px 0}
 @media(max-width:900px){.avals{grid-template-columns:1fr}}
 
 /* cta */
-.cta{position:relative;border-radius:28px;overflow:hidden;padding:4rem 3rem;background:linear-gradient(120deg,rgba(11,13,12,.92),rgba(11,13,12,.6)),url(img/3.jpg) center/cover;border:1px solid var(--line)}
+.cta{position:relative;border-radius:28px;overflow:hidden;padding:4rem 3rem;background:linear-gradient(120deg,rgba(11,13,12,.92),rgba(11,13,12,.6)),url(fotos/3.jpg) center/cover;border:1px solid var(--line)}
 .cta h2{font-size:clamp(1.8rem,3.6vw,2.8rem);max-width:18ch;margin-bottom:1rem}
 .cta p{color:#cfd9d4;max-width:46ch;margin-bottom:2rem}
 @media(max-width:600px){.cta{padding:2.6rem 1.5rem}}
+@media(max-width:760px){.cta[style*="grid"]{grid-template-columns:1fr!important}}
 
 footer{padding:3rem 0 6rem;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem}
 footer .f{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
@@ -167,7 +168,7 @@ footer a:hover{color:var(--verde)}
 
 <header id="topo">
   <div class="wrap nav">
-    <a href="#" class="marca"><img src="logo.png" alt="Logo João Neto Corretor de Imóveis"><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis</small></span></a>
+    <a href="#" class="marca"><img src="logo.png" alt="Logo João Neto Corretor de Imóveis"><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis · CRECI-MG 40.860</small></span></a>
     <nav class="menu">
       <a href="#imoveis">Imóveis</a>
       <a href="#sobre">Sobre</a>
@@ -224,12 +225,13 @@ footer a:hover{color:var(--verde)}
     <div class="rev">
       <span class="tag">Quem vai te atender</span>
       <h2>Prazer, sou o João Neto.</h2>
-      <p>Sou corretor de imóveis em Uberlândia e acompanho cada cliente de perto: entendo o que a sua família precisa, mostro as opções que fazem sentido e cuido da negociação e da papelada até a entrega das chaves.</p>
-      <p>Muitos dos meus clientes estavam comprando o primeiro imóvel. Por isso explico cada etapa com calma, sem pressa e sem empurrar nada.</p>
+      <p>Sou corretor de imóveis em Uberlândia (CRECI-MG 40.860) e acompanho cada cliente de perto: entendo o que a sua família precisa, mostro as opções que fazem sentido e cuido da negociação e da papelada até a entrega das chaves.</p>
+      <p>Muitos dos meus clientes estavam comprando o primeiro imóvel. Por isso explico cada etapa com calma, sem pressa e sem empurrar nada. Sonhos que prosperam.</p>
+      <p><a href="https://www.instagram.com/joaonetocorretor/" target="_blank" rel="noopener" style="color:var(--verde);font-weight:600">Me acompanhe no Instagram @joaonetocorretor →</a></p>
       <div class="numeros">
         <div><b>5,0</b><small>nota no Google</small></div>
         <div><b>33</b><small>avaliações de clientes</small></div>
-        <div><b>100%</b><small>atendimento pessoal</small></div>
+        <div><b>4,8 mil</b><small>seguidores no Instagram</small></div>
       </div>
     </div>
   </div>
@@ -255,6 +257,17 @@ footer a:hover{color:var(--verde)}
       <div class="passo rev"><h3>Seleção</h3><p>Separo os imóveis que realmente combinam com você.</p></div>
       <div class="passo rev"><h3>Visitas</h3><p>Marcamos no seu horário e eu vou junto.</p></div>
       <div class="passo rev"><h3>Chave na mão</h3><p>Cuido da negociação, do crédito e dos documentos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta rev" style="background:linear-gradient(120deg,#0f2a22,#0b0d0c);display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;align-items:center">
+      <div><span class="tag">Indicação Premiada</span>
+      <h2 style="max-width:20ch">Conhece alguém procurando imóvel? Indique e seja premiado.</h2>
+      <p style="margin-bottom:0">Indicou um amigo ou parente que fechou negócio comigo? Você participa do Programa Indicação Premiada. Me chama que eu te explico como funciona.</p></div>
+      <div><a class="btn btn-verde" data-zap="Olá, João! Quero indicar uma pessoa e saber como funciona a Indicação Premiada.">Quero indicar alguém</a></div>
     </div>
   </div>
 </section>
@@ -289,14 +302,14 @@ footer a:hover{color:var(--verde)}
 
 <footer>
   <div class="wrap f">
-    <a href="#" class="marca"><img src="logo.png" alt=""><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis · Uberlândia - MG</small></span></a>
-    <div>(34) 99962-2714 · <a href="painel/">Área do corretor</a></div>
+    <a href="#" class="marca"><img src="logo.png" alt=""><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis · CRECI-MG 40.860 · Uberlândia - MG</small></span></a>
+    <div>(34) 99962-2714 · <a href="https://www.instagram.com/joaonetocorretor/" target="_blank" rel="noopener">@joaonetocorretor</a> · <a href="painel/">Área do corretor</a></div>
   </div>
 </footer>
 
 <a class="zap" aria-label="WhatsApp" data-zap="Olá, João! Vim pelo seu site."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 
-<script src="imoveis.js"></script>
+<script src="dados-jn.js"></script>
 <script>
 const $ = s => document.querySelector(s);
 document.querySelectorAll('[data-zap]').forEach(a => { a.href = JN.linkWhats(a.dataset.zap); a.target = '_blank'; a.rel = 'noopener'; });
@@ -317,7 +330,7 @@ function render() {
     (!filtro.bairro || (i.bairro || '').toLowerCase().includes(filtro.bairro.toLowerCase())));
   $('#grade').innerHTML = lista.length ? lista.map(i => `
     <a class="imovel" target="_blank" rel="noopener" href="${JN.linkWhats('Olá, João! Tenho interesse no imóvel "' + i.titulo + '" (' + i.bairro + ') que vi no seu site.')}">
-      <div class="foto"><img loading="lazy" src="${esc(i.foto || 'img/7.jpg')}" alt="${esc(i.titulo)}"><span class="chip">${esc(i.finalidade)}</span>${i.destaque ? '<span class="chip v">Destaque</span>' : ''}</div>
+      <div class="foto"><img loading="lazy" src="${esc(i.foto || 'fotos/7.jpg')}" alt="${esc(i.titulo)}"><span class="chip">${esc(i.finalidade)}</span>${i.destaque ? '<span class="chip v">Destaque</span>' : ''}</div>
       <div class="info">
         <span class="bairro">${esc(i.tipo)} · ${esc(i.bairro)}</span>
         <h3>${esc(i.titulo)}</h3>

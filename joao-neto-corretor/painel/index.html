@@ -110,13 +110,13 @@ textarea{min-height:80px;resize:vertical}
 </main>
 <div class="toast" id="toast"></div>
 
-<script src="../imoveis.js"></script>
+<script src="../dados-jn.js"></script>
 <script>
 const $ = s => document.querySelector(s);
 const campos = ['titulo','tipo','finalidade','bairro','preco','quartos','vagas','area','desc'];
 let foto = '', editando = null;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const fotoUrl = f => !f ? '../img/7.jpg' : (f.startsWith('data:') ? f : '../' + f);
+const fotoUrl = f => !f ? '../fotos/7.jpg' : (f.startsWith('data:') ? f : '../' + f);
 
 function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 2200); }
 
