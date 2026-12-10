@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do corretor | João Neto</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="icon" href="../logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d0c;--card:#151a18;--line:#26322d;--tx:#f3f6f4;--mut:#9fb0a8;--verde:#2ec4a0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
+h1,h2,h3{font-family:Sora,sans-serif;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.top{display:flex;align-items:center;justify-content:space-between;padding:1rem 4%;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,13,12,.94);backdrop-filter:blur(10px);z-index:10}
+.marca{display:flex;align-items:center;gap:.7rem}
+.marca img{width:40px;height:40px;border-radius:9px}
+.marca b{font-family:Sora;display:block;line-height:1.1}
+.marca small{color:var(--mut);font-size:.75rem}
+.ver{font-size:.88rem;font-weight:600;color:var(--verde);border:1.5px solid var(--verde);padding:.5rem .9rem;border-radius:999px}
+main{width:min(1180px,92%);margin:2rem auto 4rem;display:grid;grid-template-columns:420px 1fr;gap:2rem;align-items:start}
+@media(max-width:940px){main{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.5rem}
+.box h2{font-size:1.2rem;margin-bottom:.3rem}
+.box>p{color:var(--mut);font-size:.88rem;margin-bottom:1.2rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:.35rem;font-size:.78rem;font-weight:600;color:#c7d3cd;letter-spacing:.02em}
+input,select,textarea{background:#0e1211;border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:.75rem .85rem;font:500 .95rem Inter;outline:none;transition:.2s;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--verde)}
+textarea{min-height:80px;resize:vertical}
+.foto-drop{border:1.5px dashed var(--line);border-radius:14px;min-height:150px;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:.88rem;cursor:pointer;overflow:hidden;position:relative;background:#0e1211}
+.foto-drop img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto-drop:hover{border-color:var(--verde)}
+.chk{flex-direction:row;align-items:center;gap:.6rem;font-size:.9rem}
+.chk input{width:20px;height:20px;accent-color:var(--verde)}
+.btn{border:0;cursor:pointer;border-radius:999px;padding:.9rem 1.3rem;font:600 .95rem Sora;transition:.2s}
+.btn-verde{background:var(--verde);color:#04120d}
+.btn-verde:hover{background:#4fdcb9}
+.btn-cinza{background:#222b27;color:var(--tx)}
+.acoes{display:flex;gap:.6rem}
+.acoes .btn{flex:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:1.2rem}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem}
+.stats b{font-family:Sora;font-size:1.6rem;color:var(--verde);display:block}
+.stats small{color:var(--mut);font-size:.8rem}
+.lista{display:flex;flex-direction:column;gap:.7rem}
+.item{display:grid;grid-template-columns:92px 1fr auto;gap:1rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.7rem}
+.item img{width:92px;height:72px;object-fit:cover;border-radius:10px;background:#222}
+.item h3{font-size:.98rem}
+.item small{color:var(--mut);font-size:.82rem;display:block;margin-top:.15rem}
+.item .preco{font-family:Sora;font-weight:700;font-size:.92rem;color:var(--verde);margin-top:.25rem;display:block}
+.item .ops{display:flex;gap:.4rem}
+.item .ops button{background:#222b27;border:0;color:var(--tx);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1rem}
+.item .ops button:hover{background:var(--verde);color:#04120d}
+.item.ex{opacity:.6}
+.selo-ex{font-size:.7rem;background:#2a3430;color:#c7d3cd;padding:.15rem .5rem;border-radius:6px;margin-left:.4rem;font-family:Inter;font-weight:600;vertical-align:middle}
+.titulo-lista{display:flex;justify-content:space-between;align-items:center;margin:1.4rem 0 .8rem}
+.titulo-lista h2{font-size:1.15rem}
+.aviso{background:rgba(46,196,160,.08);border:1px solid rgba(46,196,160,.3);color:#bfe9dc;border-radius:14px;padding:.8rem 1rem;font-size:.84rem;margin-bottom:1.2rem}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--verde);color:#04120d;font-weight:600;padding:.8rem 1.3rem;border-radius:999px;transition:.35s;z-index:50}
+.toast.on{transform:translateX(-50%)}
+@media(max-width:520px){.item{grid-template-columns:72px 1fr}.item img{width:72px;height:60px}.item .ops{grid-column:1/-1;justify-content:flex-end}}
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="marca" href="../"><img src="../logo.png" alt=""><span><b>Painel do corretor</b><small>João Neto · Imóveis</small></span></a>
+  <a class="ver" href="../#imoveis" target="_blank">Ver site ↗</a>
+</div>
+
+<main>
+  <div class="box" id="caixaForm">
+    <h2 id="tituloForm">Cadastrar imóvel</h2>
+    <p>Preencha e salve: o imóvel aparece na hora na vitrine do site.</p>
+    <form id="form">
+      <div class="full" style="display:flex;flex-direction:column;gap:.35rem;font-size:.78rem;font-weight:600;color:#c7d3cd">Foto principal
+        <div class="foto-drop" id="drop"><span id="dropTxt">📷 Toque para escolher uma foto</span></div>
+        <input type="file" id="arquivo" accept="image/*" hidden>
+      </div>
+      <label class="full">Título do anúncio<input id="titulo" required placeholder="Ex.: Casa 3 quartos com piscina"></label>
+      <label>Tipo<select id="tipo"><option>Casa</option><option>Apartamento</option><option>Lote</option><option>Comercial</option></select></label>
+      <label>Finalidade<select id="finalidade"><option>Venda</option><option>Aluguel</option><option>Lançamento</option></select></label>
+      <label>Bairro<input id="bairro" required placeholder="Ex.: Santa Mônica"></label>
+      <label>Preço<input id="preco" placeholder="Ex.: R$ 450.000"></label>
+      <label>Quartos<input id="quartos" type="number" min="0" inputmode="numeric"></label>
+      <label>Vagas<input id="vagas" type="number" min="0" inputmode="numeric"></label>
+      <label>Área (m²)<input id="area" type="number" min="0" inputmode="numeric"></label>
+      <label class="chk" style="align-self:end"><input type="checkbox" id="destaque"> Destaque</label>
+      <label class="full">Descrição curta<textarea id="desc" placeholder="O que esse imóvel tem de melhor?"></textarea></label>
+      <div class="full acoes">
+        <button class="btn btn-cinza" type="button" id="cancelar" hidden>Cancelar</button>
+        <button class="btn btn-verde" type="submit" id="salvar">Salvar imóvel</button>
+      </div>
+    </form>
+  </div>
+
+  <div>
+    <div class="aviso">Versão de demonstração: os imóveis cadastrados ficam salvos neste aparelho. Na versão final, o painel fica com login e tudo vai direto para o site.</div>
+    <div class="stats">
+      <div><b id="sTotal">0</b><small>no site</small></div>
+      <div><b id="sVenda">0</b><small>à venda</small></div>
+      <div><b id="sAluguel">0</b><small>para alugar</small></div>
+    </div>
+    <div class="titulo-lista"><h2>Seus imóveis</h2></div>
+    <div class="lista" id="lista"></div>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+
+<script src="../imoveis.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const campos = ['titulo','tipo','finalidade','bairro','preco','quartos','vagas','area','desc'];
+let foto = '', editando = null;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fotoUrl = f => !f ? '../img/7.jpg' : (f.startsWith('data:') ? f : '../' + f);
+
+function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 2200); }
+
+$('#drop').onclick = () => $('#arquivo').click();
+$('#arquivo').onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  const img = new Image();
+  img.onload = () => {
+    const max = 1100, k = Math.min(1, max / Math.max(img.width, img.height));
+    const c = document.createElement('canvas'); c.width = img.width * k; c.height = img.height * k;
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    foto = c.toDataURL('image/jpeg', .78);
+    $('#drop').innerHTML = `<img src="${foto}" alt="">`;
+    URL.revokeObjectURL(img.src);
+  };
+  img.src = URL.createObjectURL(f);
+};
+
+function limpar(){
+  $('#form').reset(); foto = ''; editando = null;
+  $('#drop').innerHTML = '<span>📷 Toque para escolher uma foto</span>';
+  $('#tituloForm').textContent = 'Cadastrar imóvel'; $('#salvar').textContent = 'Salvar imóvel'; $('#cancelar').hidden = true;
+}
+$('#cancelar').onclick = limpar;
+
+$('#form').onsubmit = e => {
+  e.preventDefault();
+  const lista = JN.meus();
+  const dado = { id: editando || 'm' + Date.now(), foto, destaque: $('#destaque').checked };
+  campos.forEach(c => dado[c] = $('#' + c).value.trim());
+  if (editando) { const i = lista.findIndex(x => x.id === editando); if (!dado.foto) dado.foto = lista[i].foto; lista[i] = dado; }
+  else lista.unshift(dado);
+  try { JN.salvar(lista); } catch (err) { toast('Foto muito pesada, tente outra'); return; }
+  toast(editando ? 'Imóvel atualizado ✓' : 'Imóvel publicado no site ✓');
+  limpar(); render();
+};
+
+function editar(id){
+  const i = JN.meus().find(x => x.id === id); if (!i) return;
+  editando = id; foto = '';
+  campos.forEach(c => $('#' + c).value = i[c] ?? '');
+  $('#destaque').checked = !!i.destaque;
+  $('#drop').innerHTML = `<img src="${fotoUrl(i.foto)}" alt="">`;
+  $('#tituloForm').textContent = 'Editar imóvel'; $('#salvar').textContent = 'Salvar alterações'; $('#cancelar').hidden = false;
+  $('#caixaForm').scrollIntoView({ behavior: 'smooth' });
+}
+function remover(id){
+  if (!confirm('Tirar este imóvel do site?')) return;
+  JN.salvar(JN.meus().filter(x => x.id !== id)); render(); toast('Imóvel removido');
+}
+
+function render(){
+  const meus = JN.meus(), todos = JN.todos();
+  $('#sTotal').textContent = todos.length;
+  $('#sVenda').textContent = todos.filter(i => i.finalidade !== 'Aluguel').length;
+  $('#sAluguel').textContent = todos.filter(i => i.finalidade === 'Aluguel').length;
+  const linha = (i, ex) => `
+    <div class="item ${ex ? 'ex' : ''}">
+      <img src="${esc(fotoUrl(i.foto))}" alt="">
+      <div><h3>${esc(i.titulo)}${ex ? '<span class="selo-ex">exemplo</span>' : ''}</h3><small>${esc(i.tipo)} · ${esc(i.finalidade)} · ${esc(i.bairro)}</small><span class="preco">${esc(i.preco || 'Consulte')}</span></div>
+      ${ex ? '' : `<div class="ops"><button title="Editar" onclick="editar('${i.id}')">✏️</button><button title="Remover" onclick="remover('${i.id}')">🗑️</button></div>`}
+    </div>`;
+  $('#lista').innerHTML = meus.map(i => linha(i, false)).join('') + JN.exemplos.map(i => linha(i, true)).join('');
+}
+render();
+</script>
+</body>
+</html>
