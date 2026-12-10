@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Neto Corretor de Imóveis | Casas e apartamentos em Uberlândia - MG</title>
+<meta name="description" content="João Neto, corretor de imóveis em Uberlândia - MG. Compra, venda e aluguel de casas e apartamentos, com atendimento próximo do primeiro contato até a chave na mão. Nota 5,0 no Google.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0d0c">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"João Neto Corretor de Imóveis","telephone":"+55 34 99962-2714","areaServed":"Uberlândia - MG","address":{"@type":"PostalAddress","addressLocality":"Uberlândia","addressRegion":"MG","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"33"}}
+</script>
+<style>
+:root{
+  --bg:#0b0d0c; --bg2:#121614; --card:#171c1a; --line:#24302b;
+  --tx:#f3f6f4; --mut:#9fb0a8; --verde:#2ec4a0; --verde2:#20a383; --claro:#f5f8f6;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.sora{font-family:Sora,Inter,sans-serif;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-family:Sora,sans-serif;font-size:.98rem;transition:.25s;cursor:pointer;border:0}
+.btn-verde{background:var(--verde);color:#04120d}
+.btn-verde:hover{background:#4fdcb9;transform:translateY(-2px)}
+.btn-linha{border:1.5px solid rgba(255,255,255,.25);color:#fff}
+.btn-linha:hover{border-color:var(--verde);color:var(--verde)}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
+
+/* topo */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+header.solido{background:rgba(11,13,12,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.marca{display:flex;align-items:center;gap:.7rem}
+.marca img{width:46px;height:46px;border-radius:10px}
+.marca b{font-family:Sora;font-size:1.05rem;display:block;line-height:1.1}
+.marca b span{color:var(--verde)}
+.marca small{font-size:.68rem;letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
+.menu{display:flex;gap:1.8rem;align-items:center;font-size:.93rem;color:#cfd9d4}
+.menu a:hover{color:var(--verde)}
+.menu .btn{padding:.6rem 1.1rem;font-size:.88rem}
+@media(max-width:860px){.menu a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 70px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/9.jpg) center/cover;transform:scale(1.06);animation:zoom 18s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,12,.55) 0%,rgba(11,13,12,.35) 35%,rgba(11,13,12,.95) 88%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.selo{display:inline-flex;align-items:center;gap:.55rem;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(8px);padding:.45rem .9rem;border-radius:999px;font-size:.86rem;margin-bottom:1.4rem}
+.estrelas{color:#ffc94d;letter-spacing:1px}
+.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);font-weight:800;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--verde)}
+.hero p{font-size:clamp(1.02rem,1.6vw,1.2rem);color:#d6e0db;max-width:52ch;margin:1.2rem 0 2rem}
+.hero .acoes{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* busca */
+.busca{position:relative;z-index:3;margin-top:-34px}
+.busca form{background:var(--claro);color:#0b0d0c;border-radius:22px;padding:1rem;display:grid;grid-template-columns:1.1fr 1fr 1.4fr auto;gap:.7rem;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.busca label{display:flex;flex-direction:column;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5d6b65;padding:.35rem .7rem;border-radius:12px;background:#fff;border:1px solid #e2e9e5}
+.busca select,.busca input{border:0;background:none;font:500 1rem Inter;color:#0b0d0c;outline:none;padding-top:.15rem;width:100%}
+.busca .btn{border-radius:14px;justify-content:center}
+@media(max-width:780px){.busca form{grid-template-columns:1fr 1fr}.busca label:nth-child(3){grid-column:1/-1}.busca .btn{grid-column:1/-1}}
+
+section{padding:96px 0}
+.titulo{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.6rem;flex-wrap:wrap}
+.titulo h2{font-size:clamp(1.8rem,3.6vw,2.7rem);margin-top:.5rem}
+.titulo p{color:var(--mut);max-width:44ch}
+
+/* imóveis */
+.filtros{display:flex;gap:.5rem;flex-wrap:wrap}
+.filtros button{background:var(--card);border:1px solid var(--line);color:#cfd9d4;padding:.55rem 1rem;border-radius:999px;font:500 .9rem Inter;cursor:pointer;transition:.2s}
+.filtros button.on,.filtros button:hover{background:var(--verde);border-color:var(--verde);color:#04120d}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.4rem}
+.imovel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.imovel:hover{transform:translateY(-6px);border-color:rgba(46,196,160,.5);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.imovel .foto{position:relative;aspect-ratio:4/3;overflow:hidden;background:#222}
+.imovel .foto img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.imovel:hover .foto img{transform:scale(1.06)}
+.chip{position:absolute;top:14px;left:14px;background:rgba(11,13,12,.8);backdrop-filter:blur(6px);color:#fff;font-size:.76rem;font-weight:600;padding:.3rem .7rem;border-radius:999px}
+.chip.v{left:auto;right:14px;background:var(--verde);color:#04120d}
+.imovel .info{padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.imovel .bairro{font-size:.82rem;color:var(--verde);font-weight:600}
+.imovel h3{font-size:1.12rem}
+.imovel .desc{font-size:.9rem;color:var(--mut)}
+.specs{display:flex;gap:1rem;font-size:.86rem;color:#cfd9d4;border-top:1px solid var(--line);padding-top:.8rem;margin-top:auto}
+.specs span{display:flex;align-items:center;gap:.35rem}
+.specs svg{width:16px;height:16px;stroke:var(--verde)}
+.rodape-card{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.preco{font-family:Sora;font-weight:700;font-size:1.2rem}
+.quero{font-size:.86rem;font-weight:600;color:var(--verde);display:flex;align-items:center;gap:.3rem}
+.vazio{grid-column:1/-1;text-align:center;color:var(--mut);padding:3rem;border:1px dashed var(--line);border-radius:var(--r)}
+.aviso-ex{font-size:.8rem;color:#6f817a;margin-top:1.4rem;text-align:center}
+
+/* sobre */
+.sobre{background:var(--bg2);border-block:1px solid var(--line)}
+.sobre .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+.sobre .logo-box{background:#000;border-radius:28px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);position:relative;overflow:hidden}
+.sobre .logo-box img{width:82%}
+.sobre .logo-box::before{content:"";position:absolute;width:70%;height:70%;background:radial-gradient(circle,rgba(46,196,160,.25),transparent 70%);filter:blur(30px)}
+.sobre h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.6rem 0 1.2rem}
+.sobre p{color:#c4d0ca;margin-bottom:1rem}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.numeros div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+.numeros b{font-family:Sora;font-size:1.7rem;color:var(--verde);display:block}
+.numeros small{color:var(--mut);font-size:.84rem}
+@media(max-width:860px){.sobre .grid{grid-template-columns:1fr;gap:2.5rem}.sobre .logo-box{max-width:340px}}
+
+/* serviços */
+.servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.serv{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;transition:.3s}
+.serv:hover{border-color:var(--verde)}
+.serv .ic{width:50px;height:50px;border-radius:14px;background:rgba(46,196,160,.12);display:grid;place-items:center;margin-bottom:1.1rem}
+.serv .ic svg{width:24px;height:24px;stroke:var(--verde)}
+.serv h3{font-size:1.08rem;margin-bottom:.5rem}
+.serv p{font-size:.92rem;color:var(--mut)}
+@media(max-width:960px){.servicos{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.servicos{grid-template-columns:1fr}}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:p}
+.passo{position:relative;padding:1.6rem 1.4rem;border-left:2px solid var(--line)}
+.passo::before{counter-increment:p;content:"0" counter(p);font-family:Sora;font-weight:800;font-size:2.2rem;color:var(--verde);display:block;margin-bottom:.6rem}
+.passo h3{font-size:1.05rem;margin-bottom:.4rem}
+.passo p{font-size:.9rem;color:var(--mut)}
+@media(max-width:860px){.passos{grid-template-columns:1fr 1fr}}
+
+/* avaliações */
+.avals{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.aval{background:var(--claro);color:#16201c;border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;gap:1rem}
+.aval p{font-size:.98rem}
+.aval .quem{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.aval .av{width:40px;height:40px;border-radius:50%;background:var(--verde);color:#04120d;display:grid;place-items:center;font-weight:700;font-family:Sora}
+.aval .quem b{display:block;font-size:.92rem}
+.aval .quem small{color:#61716a;font-size:.78rem}
+.google{display:flex;align-items:center;gap:1rem;margin-bottom:2.4rem;flex-wrap:wrap}
+.google .nota{font-family:Sora;font-size:3rem;font-weight:800}
+@media(max-width:900px){.avals{grid-template-columns:1fr}}
+
+/* cta */
+.cta{position:relative;border-radius:28px;overflow:hidden;padding:4rem 3rem;background:linear-gradient(120deg,rgba(11,13,12,.92),rgba(11,13,12,.6)),url(img/3.jpg) center/cover;border:1px solid var(--line)}
+.cta h2{font-size:clamp(1.8rem,3.6vw,2.8rem);max-width:18ch;margin-bottom:1rem}
+.cta p{color:#cfd9d4;max-width:46ch;margin-bottom:2rem}
+@media(max-width:600px){.cta{padding:2.6rem 1.5rem}}
+
+footer{padding:3rem 0 6rem;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem}
+footer .f{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
+footer a:hover{color:var(--verde)}
+
+.zap{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);animation:pulso 2.4s infinite}
+.zap svg{width:32px;height:32px;fill:#fff}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+
+.rev{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rev.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none}.hero-bg{animation:none}}
+</style>
+</head>
+<body>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a href="#" class="marca"><img src="logo.png" alt="Logo João Neto Corretor de Imóveis"><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis</small></span></a>
+    <nav class="menu">
+      <a href="#imoveis">Imóveis</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a class="btn btn-verde" data-zap="Olá, João! Vim pelo seu site e quero falar sobre imóveis.">Fale comigo</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="selo"><span class="estrelas">★★★★★</span> 5,0 no Google · 33 avaliações</div>
+    <h1>O imóvel certo em <em>Uberlândia</em> começa com uma conversa.</h1>
+    <p>Compra, venda e aluguel de casas e apartamentos com atendimento próximo, do primeiro contato até a chave na mão. Inclusive para quem vai comprar o primeiro imóvel.</p>
+    <div class="acoes">
+      <a class="btn btn-verde" data-zap="Olá, João! Vim pelo seu site e estou procurando um imóvel.">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+        Encontrar meu imóvel</a>
+      <a class="btn btn-linha" href="#imoveis">Ver imóveis disponíveis</a>
+    </div>
+  </div>
+</section>
+
+<div class="busca wrap">
+  <form id="formBusca">
+    <label>Quero<select id="bFin"><option value="">Comprar ou alugar</option><option>Venda</option><option>Aluguel</option><option>Lançamento</option></select></label>
+    <label>Tipo<select id="bTipo"><option value="">Todos os tipos</option><option>Casa</option><option>Apartamento</option><option>Lote</option><option>Comercial</option></select></label>
+    <label>Bairro<input id="bBairro" placeholder="Ex.: Santa Mônica, Gávea..."></label>
+    <button class="btn btn-verde" type="submit">Buscar</button>
+  </form>
+</div>
+
+<section id="imoveis">
+  <div class="wrap">
+    <div class="titulo rev">
+      <div><span class="tag">Imóveis disponíveis</span><h2>Destaques em Uberlândia</h2></div>
+      <div class="filtros" id="filtros">
+        <button class="on" data-f="">Todos</button>
+        <button data-f="Venda">Venda</button>
+        <button data-f="Aluguel">Aluguel</button>
+        <button data-f="Lançamento">Lançamentos</button>
+      </div>
+    </div>
+    <div class="grade" id="grade"></div>
+    <p class="aviso-ex">Imóveis e fotos de exemplo. Os anúncios reais entram pelo painel do corretor.</p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap grid">
+    <div class="logo-box rev"><img src="logo.png" alt="João Neto Corretor de Imóveis"></div>
+    <div class="rev">
+      <span class="tag">Quem vai te atender</span>
+      <h2>Prazer, sou o João Neto.</h2>
+      <p>Sou corretor de imóveis em Uberlândia e acompanho cada cliente de perto: entendo o que a sua família precisa, mostro as opções que fazem sentido e cuido da negociação e da papelada até a entrega das chaves.</p>
+      <p>Muitos dos meus clientes estavam comprando o primeiro imóvel. Por isso explico cada etapa com calma, sem pressa e sem empurrar nada.</p>
+      <div class="numeros">
+        <div><b>5,0</b><small>nota no Google</small></div>
+        <div><b>33</b><small>avaliações de clientes</small></div>
+        <div><b>100%</b><small>atendimento pessoal</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="titulo rev"><div><span class="tag">Como posso ajudar</span><h2>Do sonho à chave na mão</h2></div><p>Atendimento para quem quer comprar, vender ou alugar em Uberlândia e região.</p></div>
+    <div class="servicos">
+      <div class="serv rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div><h3>Comprar imóvel</h3><p>Busco opções no seu perfil e orçamento e acompanho as visitas.</p></div>
+      <div class="serv rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Vender seu imóvel</h3><p>Avaliação de preço, divulgação e negociação com compradores qualificados.</p></div>
+      <div class="serv rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></div><h3>Financiamento</h3><p>Ajuda com simulação, uso do FGTS e aprovação de crédito.</p></div>
+      <div class="serv rev"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></div><h3>Documentação</h3><p>Contrato, certidões e cartório com segurança do início ao fim.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo rev"><div><span class="tag">Passo a passo</span><h2>Simples, do jeito que deve ser</h2></div></div>
+    <div class="passos">
+      <div class="passo rev"><h3>Conversa</h3><p>Você me conta o que procura e quanto quer investir.</p></div>
+      <div class="passo rev"><h3>Seleção</h3><p>Separo os imóveis que realmente combinam com você.</p></div>
+      <div class="passo rev"><h3>Visitas</h3><p>Marcamos no seu horário e eu vou junto.</p></div>
+      <div class="passo rev"><h3>Chave na mão</h3><p>Cuido da negociação, do crédito e dos documentos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" style="background:var(--bg2);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="google rev">
+      <span class="nota">5,0</span>
+      <div><div class="estrelas" style="font-size:1.3rem">★★★★★</div><small style="color:var(--mut)">33 avaliações no Google</small></div>
+    </div>
+    <div class="avals">
+      <div class="aval rev"><span class="estrelas">★★★★★</span><p>"Nós compramos nosso primeiro imóvel com ajuda do João, que desde o início foi muito prestativo, atencioso!"</p><div class="quem"><span class="av">A</span><span><b>Ana Julia Santos</b><small>Avaliação no Google</small></span></div></div>
+      <div class="aval rev"><span class="estrelas">★★★★★</span><p>"Super atencioso e comprometido, comprei minha casa com ele e posso dizer que facilitou demais a minha vida. Confio de olhos fechados!"</p><div class="quem"><span class="av">G</span><span><b>Gustavo Henrique</b><small>Avaliação no Google</small></span></div></div>
+      <div class="aval rev"><span class="estrelas">★★★★★</span><p>"O João é um profissional íntegro e muito atencioso. Ele me ajudou na compra do meu primeiro imóvel e, com a ajuda dele, irei comprar o segundo."</p><div class="quem"><span class="av">A</span><span><b>Alexandre Henrique</b><small>Avaliação no Google</small></span></div></div>
+      <div class="aval rev"><span class="estrelas">★★★★★</span><p>"Excelente atendimento. Muito disposto a ajudar, buscando sempre a melhor opção e a que mais agrade o cliente. Recomendo a todos."</p><div class="quem"><span class="av">N</span><span><b>Natalia Brito</b><small>Avaliação no Google</small></span></div></div>
+      <div class="aval rev"><span class="estrelas">★★★★★</span><p>"O melhor de Uberlândia e região, sem dúvidas o mais atencioso. Obrigado pelo trabalho maravilhoso."</p><div class="quem"><span class="av">H</span><span><b>Huriel Coelho</b><small>Avaliação no Google</small></span></div></div>
+      <div class="aval rev" style="background:var(--verde);justify-content:center"><h3 style="font-size:1.4rem;color:#04120d">Quer ser o próximo a pegar a chave?</h3><a class="btn" style="background:#0b0d0c;color:#fff;align-self:flex-start" data-zap="Olá, João! Vi as avaliações no seu site e quero ajuda para encontrar um imóvel.">Falar com o João</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta rev">
+      <span class="tag">Vai vender ou comprar?</span>
+      <h2>Me chama no WhatsApp e vamos achar o seu imóvel.</h2>
+      <p>Respondo pessoalmente, sem robô. Me conta o que você procura.</p>
+      <a class="btn btn-verde" data-zap="Olá, João! Vim pelo seu site e quero conversar sobre um imóvel.">Chamar no WhatsApp · (34) 99962-2714</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f">
+    <a href="#" class="marca"><img src="logo.png" alt=""><span><b>JOÃO <span>NETO</span></b><small>Corretor de imóveis · Uberlândia - MG</small></span></a>
+    <div>(34) 99962-2714 · <a href="painel/">Área do corretor</a></div>
+  </div>
+</footer>
+
+<a class="zap" aria-label="WhatsApp" data-zap="Olá, João! Vim pelo seu site."><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script src="imoveis.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+document.querySelectorAll('[data-zap]').forEach(a => { a.href = JN.linkWhats(a.dataset.zap); a.target = '_blank'; a.rel = 'noopener'; });
+addEventListener('scroll', () => $('#topo').classList.toggle('solido', scrollY > 40), { passive: true });
+
+const ico = {
+  q: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 18h18M5 9V5h14v4"/></svg>',
+  v: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 17h14l-1.5-6h-11zM7 17v2M17 17v2M6.5 11 8 6h8l1.5 5"/></svg>',
+  a: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>'
+};
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let filtro = { fin: '', tipo: '', bairro: '' };
+
+function render() {
+  const lista = JN.todos().filter(i =>
+    (!filtro.fin || i.finalidade === filtro.fin) &&
+    (!filtro.tipo || i.tipo === filtro.tipo) &&
+    (!filtro.bairro || (i.bairro || '').toLowerCase().includes(filtro.bairro.toLowerCase())));
+  $('#grade').innerHTML = lista.length ? lista.map(i => `
+    <a class="imovel" target="_blank" rel="noopener" href="${JN.linkWhats('Olá, João! Tenho interesse no imóvel "' + i.titulo + '" (' + i.bairro + ') que vi no seu site.')}">
+      <div class="foto"><img loading="lazy" src="${esc(i.foto || 'img/7.jpg')}" alt="${esc(i.titulo)}"><span class="chip">${esc(i.finalidade)}</span>${i.destaque ? '<span class="chip v">Destaque</span>' : ''}</div>
+      <div class="info">
+        <span class="bairro">${esc(i.tipo)} · ${esc(i.bairro)}</span>
+        <h3>${esc(i.titulo)}</h3>
+        ${i.desc ? `<p class="desc">${esc(i.desc)}</p>` : ''}
+        <div class="specs">
+          ${i.quartos ? `<span>${ico.q}${esc(i.quartos)} quartos</span>` : ''}
+          ${i.vagas ? `<span>${ico.v}${esc(i.vagas)} vagas</span>` : ''}
+          ${i.area ? `<span>${ico.a}${esc(i.area)} m²</span>` : ''}
+        </div>
+        <div class="rodape-card"><span class="preco">${esc(i.preco || 'Consulte')}</span><span class="quero">Tenho interesse →</span></div>
+      </div>
+    </a>`).join('') : '<div class="vazio">Nenhum imóvel com esse filtro agora. Me chama no WhatsApp que eu procuro pra você!</div>';
+}
+render();
+
+$('#filtros').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filtros button').forEach(x => x.classList.toggle('on', x === b));
+  filtro.fin = b.dataset.f; $('#bFin').value = b.dataset.f; render();
+});
+$('#formBusca').addEventListener('submit', e => {
+  e.preventDefault();
+  filtro = { fin: $('#bFin').value, tipo: $('#bTipo').value, bairro: $('#bBairro').value.trim() };
+  document.querySelectorAll('#filtros button').forEach(x => x.classList.toggle('on', x.dataset.f === filtro.fin));
+  render(); $('#imoveis').scrollIntoView();
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.rev').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
