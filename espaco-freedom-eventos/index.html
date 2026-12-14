@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espaço Freedom Eventos | Salão de Festas e Área de Lazer no Laranjeiras — Uberlândia - MG</title>
+  <meta name="description" content="Espaço Freedom Eventos no bairro Laranjeiras em Uberlândia - MG. Salão estruturado para até 80 pessoas com piscina, churrasqueira, mesas, cadeiras, freezer e geladeira. Nota 4,8 no Google." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#1A332A" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EventVenue",
+    "name": "Espaço Freedom Eventos",
+    "telephone": "+55 34 99127-6100",
+    "maximumAttendeeCapacity": 80,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Isaias Lopes Medeiros, 141 - Laranjeiras",
+      "addressLocality": "Uberlândia",
+      "addressRegion": "MG",
+      "postalCode": "38410-475",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "23"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --forest: #1A332A;
+      --forest-deep: #11231D;
+      --sand: #FBF8F3;
+      --sand-2: #F2ECE2;
+      --card: #FFFFFF;
+      --amber: #D97736;
+      --amber-hover: #C26426;
+      --gold: #E5A93C;
+      --ink: #1C2320;
+      --muted: #5A6560;
+      --line: #E4DDD2;
+      --wa: #1E9E52;
+      --radius: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--sand); color: var(--ink); line-height: 1.65;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    h1, h2, h3, .sora { font-family: 'Sora', Inter, sans-serif; line-height: 1.15; letter-spacing: -0.02em; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(251, 248, 243, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 74px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; }
+    .brand-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: var(--forest); color: var(--gold);
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .brand-text strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.05rem; color: var(--forest); line-height: 1.1; }
+    .brand-text span { display: block; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber); font-weight: 600; }
+    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+    .nav a:hover { color: var(--forest); }
+    @media (max-width: 820px) { .nav a:not(.btn) { display: none; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-family: 'Sora', sans-serif;
+      font-weight: 600; font-size: 0.94rem; transition: all 0.22s ease; cursor: pointer; border: 0;
+    }
+    .btn-primary { background: var(--amber); color: #fff; }
+    .btn-primary:hover { background: var(--amber-hover); transform: translateY(-2px); }
+    .btn-dark { background: var(--forest); color: #fff; }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.45); color: #fff; background: rgba(17,35,29,0.35); }
+    .btn-outline:hover { border-color: #fff; background: rgba(17,35,29,0.65); }
+    .btn-sm { padding: 9px 17px; font-size: 0.85rem; }
+
+    /* Hero */
+    .hero {
+      position: relative; min-height: 86svh; display: flex; align-items: flex-end;
+      padding: 90px 0 64px; overflow: hidden; background: var(--forest-deep); color: #fff;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('img/hero.jpg') center/cover no-repeat;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(17,35,29,0.42) 0%, rgba(17,35,29,0.36) 35%, rgba(17,35,29,0.92) 86%, var(--forest-deep) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 720px; }
+    .badge-top {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(17,35,29,0.75); border: 1px solid rgba(229,169,60,0.4);
+      backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px;
+      font-size: 0.84rem; margin-bottom: 18px;
+    }
+    .stars { color: #F5B942; letter-spacing: 1px; }
+    .hero h1 { font-size: clamp(2.1rem, 5.2vw, 3.8rem); font-weight: 800; margin-bottom: 16px; }
+    .hero h1 span { color: var(--gold); }
+    .hero p { font-size: clamp(1rem, 1.6vw, 1.14rem); color: #E2EAE6; max-width: 54ch; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* Highlights strip */
+    .strip { background: var(--forest-deep); color: #fff; padding: 26px 0 34px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    @media (max-width: 760px) { .strip-grid { grid-template-columns: repeat(2, 1fr); } }
+    .strip-item {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px; padding: 16px;
+    }
+    .strip-item strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.25rem; color: var(--gold); margin-bottom: 2px; }
+    .strip-item span { font-size: 0.84rem; color: #C9D5CF; }
+
+    section { padding: 76px 0; }
+    .eyebrow {
+      display: inline-block; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--amber); margin-bottom: 8px;
+    }
+    .sec-head { max-width: 640px; margin-bottom: 38px; }
+    .sec-head h2 { font-size: clamp(1.85rem, 3.8vw, 2.7rem); color: var(--forest); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+
+    /* Ambientes */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    @media (max-width: 880px) { .grid-3 { grid-template-columns: 1fr; } }
+    .env-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; box-shadow: 0 12px 30px rgba(26,51,42,0.05); display: flex; flex-direction: column;
+    }
+    .env-card .photo { aspect-ratio: 4/3; overflow: hidden; background: #ddd; }
+    .env-card .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .env-card .body { padding: 20px; flex: 1; }
+    .env-card h3 { font-size: 1.15rem; color: var(--forest); margin-bottom: 8px; }
+    .env-card p { font-size: 0.92rem; color: var(--muted); }
+    .note-img { font-size: 0.78rem; color: #7C7971; margin-top: 18px; text-align: center; }
+
+    /* Checklist estrutura */
+    .infra-sec { background: var(--sand-2); border-block: 1px solid var(--line); }
+    .infra-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 820px) { .infra-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .infra-grid { grid-template-columns: 1fr; } }
+    .infra-box {
+      background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .check-dot {
+      width: 28px; height: 28px; border-radius: 999px; background: rgba(26,51,42,0.1);
+      color: var(--forest); display: grid; place-items: center; font-weight: 800; flex-shrink: 0; font-size: 0.85rem;
+    }
+    .infra-box strong { display: block; font-size: 0.98rem; color: var(--forest); margin-bottom: 3px; }
+    .infra-box span { font-size: 0.86rem; color: var(--muted); }
+
+    /* Reviews */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
+    .rev {
+      background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; display: flex; flex-direction: column; gap: 12px;
+      box-shadow: 0 10px 26px rgba(26,51,42,0.04);
+    }
+    .rev p { font-size: 0.94rem; color: var(--ink); }
+    .rev-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
+    .rev-foot strong { color: var(--forest); }
+
+    /* Booking & Location */
+    .booking-sec { background: var(--forest); color: #fff; }
+    .booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    @media (max-width: 820px) { .booking-grid { grid-template-columns: 1fr; } }
+    .form-box {
+      background: #fff; color: var(--ink); border-radius: var(--radius); padding: 28px;
+    }
+    .form-box h3 { font-size: 1.45rem; color: var(--forest); margin-bottom: 6px; }
+    .form-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--forest); margin-bottom: 5px; }
+    .field input, .field select {
+      width: 100%; padding: 11px 13px; border-radius: 10px;
+      border: 1px solid #D5CEC2; font: inherit; font-size: 0.94rem; background: #FCFBF9;
+    }
+    .loc-box { padding: 8px 0; }
+    .loc-box h3 { font-size: 1.65rem; margin-bottom: 14px; }
+    .loc-item { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 0.94rem; color: #DFEAE4; }
+    .loc-item small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 3px; }
+
+    footer {
+      background: var(--forest-deep); color: #A6B8B0; padding: 26px 0;
+      text-align: center; font-size: 0.84rem; border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .wa-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 50;
+      background: var(--wa); color: #fff; font-family: 'Sora', sans-serif;
+      font-weight: 700; font-size: 0.88rem; padding: 13px 18px; border-radius: 999px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.3); display: inline-flex; align-items: center; gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="#" class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"/>
+          <path d="M9 21V12h6v9"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <strong>Espaço Freedom</strong>
+        <span>Eventos • Laranjeiras</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="#ambientes">O Espaço</a>
+      <a href="#estrutura">Estrutura</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#reservas">Localização</a>
+      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://wa.me/5534991276100?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20datas%20dispon%C3%ADveis%20no%20Espa%C3%A7o%20Freedom%20Eventos.">
+        Consultar data
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Área externa com piscina e espaço gourmet para eventos"></div>
+  <div class="container hero-content">
+    <div class="badge-top">
+      <span class="stars">★★★★★</span>
+      <span><strong>4,8</strong> no Google (23 avaliações) • Bairro Laranjeiras</span>
+    </div>
+    <h1>Seu evento dentro da cidade, com <span>piscina, conforto e praticidade</span>.</h1>
+    <p>
+      Localizado no Laranjeiras em Uberlândia, o Espaço Freedom recebe até 80 pessoas com área gourmet completa,
+      churrasqueira, piscina e mobiliário novo para aniversários, confraternizações e momentos especiais.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5534991276100?text=Ol%C3%A1!%20Quero%20saber%20valores%20e%20disponibilidade%20do%20Espa%C3%A7o%20Freedom.">
+        Verificar disponibilidade no WhatsApp
+      </a>
+      <a class="btn btn-outline" href="#estrutura">Ver o que está incluso</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="container strip-grid">
+    <div class="strip-item">
+      <strong>Até 80 pessoas</strong>
+      <span>Ideal para festas íntimas e médias</span>
+    </div>
+    <div class="strip-item">
+      <strong>Piscina &amp; Lazer</strong>
+      <span>Área externa agradável e segura</span>
+    </div>
+    <div class="strip-item">
+      <strong>Laranjeiras</strong>
+      <span>Fácil acesso sem sair da cidade</span>
+    </div>
+    <div class="strip-item">
+      <strong>08h às 22h</strong>
+      <span>Funcionamento todos os dias</span>
+    </div>
+  </div>
+</div>
+
+<section id="ambientes">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Ambientes bem cuidados</span>
+      <h2>Estrutura pensada para você curtir a festa sem dor de cabeça</h2>
+      <p>Espaço limpo, organizado e pronto para receber seus convidados com ótimo custo-benefício em Uberlândia.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="env-card">
+        <div class="photo"><img src="img/hero.jpg" alt="Piscina e área de convivência iluminada" /></div>
+        <div class="body">
+          <h3>Piscina &amp; Área Externa</h3>
+          <p>Ambiente aberto bem distribuído para aproveitar dias ensolarados em família ou confraternizações até a noite.</p>
+        </div>
+      </article>
+
+      <article class="env-card">
+        <div class="photo"><img src="img/gourmet.jpg" alt="Área gourmet com churrasqueira e apoio" /></div>
+        <div class="body">
+          <h3>Área Gourmet &amp; Churrasqueira</h3>
+          <p>Churrasqueira pronta para uso, bancada prática, freezer e geladeira funcionando perfeitamente para bebidas e buffet.</p>
+        </div>
+      </article>
+
+      <article class="env-card">
+        <div class="photo"><img src="img/festa.jpg" alt="Salão organizado para aniversários e eventos" /></div>
+        <div class="body">
+          <h3>Salão com Mobiliário Novo</h3>
+          <p>Mesas e cadeiras novas e bem conservadas para acomodar confortavelmente aniversários, chás e encontros.</p>
+        </div>
+      </article>
+    </div>
+    <p class="note-img">* Fotos ilustrativas de demonstração — substituímos pelas fotos reais do Espaço Freedom assim que aprovar a prévia.</p>
+  </div>
+</section>
+
+<section id="estrutura" class="infra-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Tudo pronto para receber</span>
+      <h2>O que você encontra no Espaço Freedom</h2>
+      <p>Ideal para aniversários, chás de bebê, batizados, confraternizações de empresas e encontros de família.</p>
+    </div>
+
+    <div class="infra-grid">
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Capacidade até 80 convidados</strong>
+          <span>Layout bem distribuído e aconchegante sem aperto.</span>
+        </div>
+      </div>
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Piscina privativa</strong>
+          <span>Lazer completo para festas diurnas e fins de semana.</span>
+        </div>
+      </div>
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Churrasqueira equipada</strong>
+          <span>Espaço dedicado para o churrasco e apoio de cozinha.</span>
+        </div>
+      </div>
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Freezer e geladeira</strong>
+          <span>Equipamentos revisados e gelando bem para sua festa.</span>
+        </div>
+      </div>
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Mesas e cadeiras novas</strong>
+          <span>Economize no aluguel extra de mobiliário básico.</span>
+        </div>
+      </div>
+      <div class="infra-box">
+        <div class="check-dot">✓</div>
+        <div>
+          <strong>Localização urbana</strong>
+          <span>No bairro Laranjeiras, fácil de chegar e pedir entregas.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Avaliações reais no Google (4,8 ★)</span>
+      <h2>Quem já comemorou aqui recomenda</h2>
+      <p>Comentários públicos de clientes que realizaram festas e encontros no Espaço Freedom.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Local com uma ótima localização, dentro da cidade! Muito bem organizado e distribuído, pessoal da casa deu toda a assistência que precisamos. Recomendo muito!”</p>
+        <div class="rev-foot">
+          <strong>Ludmilla Ribeiro</strong>
+          <span>Google • recente</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Ótimo espaço para festas! Excelente custo-benefício, bem estruturado, organizado e com tudo funcionando perfeitamente. Atendimento educado e prestativo.”</p>
+        <div class="rev-foot">
+          <strong>Tatiany Santos</strong>
+          <span>Google Maps</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Experiência incrível, espaço perfeito, lindo e aconchegante, ideal pra realizar o evento com segurança e estilo, super indico.”</p>
+        <div class="rev-foot">
+          <strong>Raquel Caetano</strong>
+          <span>Google Maps</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reservas" class="booking-sec">
+  <div class="container booking-grid">
+    <div class="form-box">
+      <h3>Consulte data e valor agora</h3>
+      <p>Informe o tipo de evento e a data desejada para receber as condições direto no WhatsApp.</p>
+      <form id="agendaForm">
+        <div class="field">
+          <label for="evento">Tipo de evento</label>
+          <select id="evento">
+            <option value="Aniversário">Aniversário</option>
+            <option value="Confraternização de Empresa">Confraternização de Empresa</option>
+            <option value="Chá de Bebê / Revelação">Chá de Bebê / Revelação</option>
+            <option value="Encontro de Família / Day Use">Encontro de Família / Day Use</option>
+            <option value="Outro evento">Outro evento</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="data">Data desejada</label>
+          <input id="data" type="text" placeholder="Ex.: Sábado dia 20/02" />
+        </div>
+        <div class="field">
+          <label for="qtd">Quantidade estimada de convidados</label>
+          <input id="qtd" type="text" placeholder="Ex.: 50 pessoas" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Consultar disponibilidade no WhatsApp</button>
+      </form>
+    </div>
+
+    <div class="loc-box">
+      <h3>Localização &amp; Horários</h3>
+      <div class="loc-item">
+        <small>Endereço</small>
+        R. Isaias Lopes Medeiros, 141 — Laranjeiras<br />Uberlândia - MG, 38410-475
+      </div>
+      <div class="loc-item">
+        <small>Horário de funcionamento</small>
+        Segunda a domingo: 08:00 às 22:00
+      </div>
+      <div class="loc-item">
+        <small>WhatsApp para visitas e reservas</small>
+        (34) 99127-6100
+      </div>
+      <div style="margin-top:22px">
+        <a class="btn btn-outline" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/5534991276100?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20para%20conhecer%20o%20Espa%C3%A7o%20Freedom%20Eventos.">
+          Agendar visita ao espaço
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    Espaço Freedom Eventos • R. Isaias Lopes Medeiros, 141 - Laranjeiras, Uberlândia - MG • (34) 99127-6100
+  </div>
+</footer>
+
+<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/5534991276100?text=Ol%C3%A1!%20Quero%20consultar%20disponibilidade%20no%20Espa%C3%A7o%20Freedom%20Eventos.">
+  WhatsApp Reservas
+</a>
+
+<script>
+document.getElementById('agendaForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const ev = document.getElementById('evento').value;
+  const dt = document.getElementById('data').value.trim();
+  const q = document.getElementById('qtd').value.trim();
+  let msg = `Olá! Gostaria de consultar disponibilidade e valor do Espaço Freedom para *${ev}*`;
+  if (dt) msg += ` na data *${dt}*`;
+  if (q) msg += ` (cerca de ${q})`;
+  msg += '.';
+  window.open('https://wa.me/5534991276100?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+});
+</script>
+
+</body>
+</html>
