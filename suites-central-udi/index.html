@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suítes Central Udi | Hospedagem Privativa no Centro de Uberlândia - MG</title>
+  <meta name="description" content="Suítes Central Udi (antigo Hostel Central) no Centro de Uberlândia - MG. Agora 100% suítes privativas com banheiro exclusivo, ar-condicionado, Wi-Fi e terraço, sob a mesma direção avaliada com 4,8★ no Google." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#162432" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Suítes Central Udi",
+    "alternateName": "Antigo Hostel Central UDI",
+    "telephone": "+55 34 99996-2380",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Duque de Caxias, 606 - Centro",
+      "addressLocality": "Uberlândia",
+      "addressRegion": "MG",
+      "postalCode": "38400-142",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "51"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #162432;
+      --navy-deep: #0F1A24;
+      --ivory: #FAF8F4;
+      --sand: #F1ECE3;
+      --white: #FFFFFF;
+      --bronze: #B87344;
+      --bronze-hover: #9F5E33;
+      --gold: #DFB06E;
+      --ink: #1B232B;
+      --muted: #58636D;
+      --line: #E3DDD3;
+      --wa: #1E9E52;
+      --radius: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--ivory); color: var(--ink); line-height: 1.65;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    h1, h2, h3, .serif { font-family: 'Cormorant Garamond', Georgia, serif; line-height: 1.12; letter-spacing: -0.01em; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top notice */
+    .top-bar {
+      background: var(--navy-deep); color: #E4ECF3; font-size: 0.82rem;
+      text-align: center; padding: 8px 14px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar strong { color: var(--gold); }
+
+    /* Header */
+    .header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 248, 244, 0.93); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 72px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 11px; background: var(--navy);
+      color: var(--gold); display: grid; place-items: center; flex-shrink: 0;
+    }
+    .brand-text strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--navy); line-height: 1; }
+    .brand-text span { display: block; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze); font-weight: 700; margin-top: 2px; }
+    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+    .nav a:hover { color: var(--navy); }
+    @media (max-width: 820px) { .nav a:not(.btn) { display: none; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 0.93rem;
+      transition: all 0.22s ease; cursor: pointer; border: 0;
+    }
+    .btn-primary { background: var(--bronze); color: #fff; }
+    .btn-primary:hover { background: var(--bronze-hover); transform: translateY(-2px); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.45); color: #fff; background: rgba(15,26,36,0.4); }
+    .btn-outline:hover { border-color: #fff; background: rgba(15,26,36,0.7); }
+    .btn-sm { padding: 9px 17px; font-size: 0.85rem; }
+
+    /* Hero */
+    .hero {
+      position: relative; min-height: 85svh; display: flex; align-items: flex-end;
+      padding: 88px 0 64px; overflow: hidden; background: var(--navy-deep); color: #fff;
+    }
+    .hero-bg { position: absolute; inset: 0; background: url('img/hero.jpg') center/cover no-repeat; }
+    .hero::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(15,26,36,0.45) 0%, rgba(15,26,36,0.42) 38%, rgba(15,26,36,0.92) 86%, var(--navy-deep) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 740px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(15,26,36,0.76); border: 1px solid rgba(223,176,110,0.45);
+      backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px;
+      font-size: 0.83rem; color: #F7F2EA; margin-bottom: 18px;
+    }
+    .stars { color: #F5B942; letter-spacing: 1px; }
+    .hero h1 { font-size: clamp(2.35rem, 5.5vw, 4.1rem); font-weight: 700; margin-bottom: 16px; }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero p { font-size: clamp(1rem, 1.6vw, 1.14rem); color: #E2E7EC; max-width: 56ch; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* Trust strip */
+    .trust { background: var(--navy-deep); color: #fff; padding: 24px 0 34px; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    @media (max-width: 760px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+    .trust-card {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 14px; padding: 16px;
+    }
+    .trust-card strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; color: var(--gold); line-height: 1.1; margin-bottom: 3px; }
+    .trust-card span { font-size: 0.83rem; color: #C6D1DB; }
+
+    section { padding: 76px 0; }
+    .eyebrow {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase; color: var(--bronze); margin-bottom: 8px;
+    }
+    .sec-head { max-width: 650px; margin-bottom: 38px; }
+    .sec-head h2 { font-size: clamp(2rem, 4vw, 2.9rem); color: var(--navy); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+
+    /* Evolution banner */
+    .evolution-box {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+      box-shadow: 0 14px 36px rgba(22,36,50,0.05); margin-bottom: 42px;
+    }
+    @media (max-width: 820px) { .evolution-box { grid-template-columns: 1fr; } }
+    .evolution-box h3 { font-size: 1.8rem; color: var(--navy); margin-bottom: 10px; }
+    .evolution-box p { color: var(--muted); font-size: 0.95rem; }
+    .ev-pills { display: grid; gap: 10px; }
+    .ev-pill {
+      background: var(--sand); border-radius: 12px; padding: 12px 15px;
+      font-size: 0.9rem; font-weight: 600; color: var(--navy); display: flex; align-items: center; gap: 10px;
+    }
+    .ev-pill span { color: var(--bronze); font-weight: 800; }
+
+    /* Suites cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    @media (max-width: 880px) { .grid-3 { grid-template-columns: 1fr; } }
+    .suite-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 12px 30px rgba(22,36,50,0.05);
+    }
+    .suite-card .photo { aspect-ratio: 4/3; overflow: hidden; background: #ddd; position: relative; }
+    .suite-card .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .suite-card .tag-priv {
+      position: absolute; top: 12px; left: 12px; background: rgba(22,36,50,0.85); color: #fff;
+      font-size: 0.74rem; font-weight: 600; padding: 5px 11px; border-radius: 999px;
+    }
+    .suite-card .body { padding: 22px; display: flex; flex-direction: column; flex: 1; gap: 9px; }
+    .suite-card h3 { font-size: 1.5rem; color: var(--navy); }
+    .suite-card p { font-size: 0.92rem; color: var(--muted); flex: 1; }
+    .suite-card .cta { font-size: 0.88rem; font-weight: 700; color: var(--bronze); margin-top: 4px; }
+    .note-img { font-size: 0.78rem; color: #7C776E; margin-top: 18px; text-align: center; }
+
+    /* Amenities */
+    .amen-sec { background: var(--sand); border-block: 1px solid var(--line); }
+    .amen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 820px) { .amen-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .amen-grid { grid-template-columns: 1fr; } }
+    .amen-box {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+    }
+    .amen-box strong { display: block; font-size: 0.98rem; color: var(--navy); margin-bottom: 4px; }
+    .amen-box span { font-size: 0.87rem; color: var(--muted); }
+
+    /* Reviews */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
+    .rev {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .rev p { font-size: 0.93rem; color: var(--ink); }
+    .rev-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
+    .rev-foot strong { color: var(--navy); }
+
+    /* Direct reservation */
+    .res-sec { background: var(--navy); color: #fff; }
+    .res-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    @media (max-width: 820px) { .res-grid { grid-template-columns: 1fr; } }
+    .form-box {
+      background: var(--white); color: var(--ink); border-radius: var(--radius); padding: 28px;
+    }
+    .form-box h3 { font-size: 1.75rem; color: var(--navy); margin-bottom: 6px; }
+    .form-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--navy); margin-bottom: 5px; }
+    .field input, .field select {
+      width: 100%; padding: 11px 13px; border-radius: 10px;
+      border: 1px solid #D5CEC2; font: inherit; font-size: 0.94rem; background: #FCFBF9;
+    }
+    .loc-panel h3 { font-size: 1.8rem; margin-bottom: 14px; }
+    .loc-item { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 0.94rem; color: #DDE6EE; }
+    .loc-item small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 3px; }
+
+    footer {
+      background: var(--navy-deep); color: #9FB0BF; padding: 26px 0;
+      text-align: center; font-size: 0.84rem; border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .wa-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 50;
+      background: var(--wa); color: #fff; font-weight: 700; font-size: 0.9rem;
+      padding: 13px 18px; border-radius: 999px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.32); display: inline-flex; align-items: center; gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+  <strong>Nova fase:</strong> Antigo Hostel Central UDI — agora <strong>100% suítes privativas</strong> sob a mesma direção • Reserve direto sem taxas de app
+</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="#" class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 17v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5"/>
+          <path d="M2 17h20"/>
+          <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/>
+          <path d="M12 4v6"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <strong>Suítes Central Udi</strong>
+        <span>Centro • Uberlândia - MG</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="#suites">Suítes</a>
+      <a href="#comodidades">Comodidades</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#reservar">Localização</a>
+      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20di%C3%A1ria%20nas%20Su%C3%ADtes%20Central%20Udi%20sem%20taxa%20de%20aplicativo.">
+        Reservar direto
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Suíte privativa aconchegante no Centro de Uberlândia"></div>
+  <div class="container hero-content">
+    <div class="pill">
+      <span class="stars">★★★★★</span>
+      <span><strong>4,8</strong> no Google (51 avaliações) • Mesma direção do antigo Hostel Central</span>
+    </div>
+    <h1>Conforto <em>100% privativo</em> no coração de Uberlândia.</h1>
+    <p>
+      Evoluímos para oferecer exclusivamente suítes privativas com banheiro próprio, chave individual, ar-condicionado e Wi-Fi —
+      com a mesma hospitalidade bem avaliada no Google, Airbnb e Booking, a poucos passos de tudo no Centro.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20verificar%20disponibilidade%20de%20su%C3%ADte%20privativa%20em%20Uberl%C3%A2ndia.">
+        Consultar tarifa direta no WhatsApp
+      </a>
+      <a class="btn btn-outline" href="#suites">Conhecer as suítes</a>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container trust-grid">
+    <div class="trust-card">
+      <strong>100% Privativo</strong>
+      <span>Banheiro exclusivo e zero quartos compartilhados</span>
+    </div>
+    <div class="trust-card">
+      <strong>4,8 ★ Google</strong>
+      <span>51 avaliações reais de hóspedes</span>
+    </div>
+    <div class="trust-card">
+      <strong>Centro (Udi)</strong>
+      <span>Pertinho da Praça Tubal Vilela e Teatro Rondon</span>
+    </div>
+    <div class="trust-card">
+      <strong>Sem taxa de app</strong>
+      <span>Melhor valor reservando direto no WhatsApp</span>
+    </div>
+  </div>
+</div>
+
+<section id="suites">
+  <div class="container">
+    <div class="evolution-box">
+      <div>
+        <span class="eyebrow">Antigo Hostel Central UDI</span>
+        <h3>Mesma equipe atenciosa, agora com privacidade total em todas as acomodações</h3>
+        <p>
+          Ouvindo nossos hóspedes de trabalho, estudo e lazer em Uberlândia, encerramos os quartos compartilhados
+          para trabalhar exclusivamente com <strong>suítes privativas</strong>. Você continua contando com nossa
+          localização central privilegiada e atendimento próximo, agora com tranquilidade total no seu quarto.
+        </p>
+      </div>
+      <div class="ev-pills">
+        <div class="ev-pill"><span>✓</span> Chave individual e banheiro exclusivo</div>
+        <div class="ev-pill"><span>✓</span> Ideal para viagens a trabalho, concursos e casais</div>
+        <div class="ev-pill"><span>✓</span> Mesma gestão elogiada no Google, Airbnb e Booking</div>
+      </div>
+    </div>
+
+    <div class="sec-head">
+      <span class="eyebrow">Acomodações</span>
+      <h2>Suítes pensadas para descansar bem no Centro</h2>
+      <p>Ambientes limpos, bem ventilados e equipados para estadias curtas ou longas.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/hero.jpg" alt="Suíte Casal Privativa" />
+          <span class="tag-priv">Suíte Privativa</span>
+        </div>
+        <div class="body">
+          <h3>Suíte Casal</h3>
+          <p>Cama confortável com enxoval limpo, ar-condicionado, Wi-Fi de alta velocidade e banheiro privativo exclusivo.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20Su%C3%ADte%20Casal%20no%20Su%C3%ADtes%20Central%20Udi.">Consultar disponibilidade →</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/suite-work.jpg" alt="Suíte Executiva / Individual com bancada" />
+          <span class="tag-priv">Trabalho &amp; Estudo</span>
+        </div>
+        <div class="body">
+          <h3>Suíte Individual / Dupla</h3>
+          <p>Perfeita para quem vem a Uberlândia a trabalho, congressos ou provas: espaço tranquilo, Wi-Fi estável e climatização.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20Su%C3%ADte%20Individual%20ou%20Dupla.">Consultar disponibilidade →</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/banheiro.jpg" alt="Banheiro privativo exclusivo em cada suíte" />
+          <span class="tag-priv">Banheiro Exclusivo</span>
+        </div>
+        <div class="body">
+          <h3>Banheiro Privativo &amp; Cuidado</h3>
+          <p>Todas as suítes possuem banheiro privativo dentro do quarto, água quente e higienização caprichada.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20saber%20valores%20diretos%20para%20hospedagem%20em%20Uberl%C3%A2ndia.">Pedir cotação direta →</a>
+        </div>
+      </article>
+    </div>
+    <p class="note-img">* Fotos ilustrativas de prévia — assim que aprovar, inserimos as fotos reais das suítes e do terraço do Suítes Central Udi.</p>
+  </div>
+</section>
+
+<section id="comodidades" class="amen-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Estrutura &amp; Facilidades</span>
+      <h2>Tudo o que você precisa a poucos passos</h2>
+      <p>Praticidade de estar no Centro com atmosfera acolhedora de casa.</p>
+    </div>
+
+    <div class="amen-grid">
+      <div class="amen-box">
+        <strong>Wi-Fi gratuito &amp; Ar-condicionado</strong>
+        <span>Conectividade estável para reuniões remotas e conforto térmico garantido.</span>
+      </div>
+      <div class="amen-box">
+        <strong>Terraço com vista no topo</strong>
+        <span>Um dos cantinhos mais elogiados pelos hóspedes para relaxar ao fim do dia.</span>
+      </div>
+      <div class="amen-box">
+        <strong>Café da manhã (opcional)</strong>
+        <span>Opção prática e saborosa para começar o dia sem pressa (consulte inclusão).</span>
+      </div>
+      <div class="amen-box">
+        <strong>Pet-friendly (sob consulta)</strong>
+        <span>Seu animalzinho de estimação é bem-vindo mediante aviso prévio na reserva.</span>
+      </div>
+      <div class="amen-box">
+        <strong>Estacionamento (sob consulta)</strong>
+        <span>Opções práticas de estacionamento disponíveis para quem vem de carro.</span>
+      </div>
+      <div class="amen-box">
+        <strong>Localização estratégica</strong>
+        <span>Rua Duque de Caxias, próximo ao Teatro Rondon Pacheco, Terminal Central e farmácias.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Reputação Construída no Centro</span>
+      <h2>4,8 ★ no Google sob a mesma direção</h2>
+      <p>Avaliações reais de hóspedes que já aprovaram o acolhimento da equipe.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Minha estadia foi maravilhosa! Desde o momento em que cheguei, me senti muito bem-vinda e acolhida. O quarto super confortável, e o café da manhã delicioso. Os donos são pessoas incrivelmente atenciosas e gentis.”</p>
+        <div class="rev-foot">
+          <strong>Marilene Vieira</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Lugar incrível, com uma atmosfera acolhedora e equipe extremamente receptiva. Localização excelente no centro de Uberlândia. O terraço no topo é simplesmente encantador e fez toda a diferença na experiência.”</p>
+        <div class="rev-foot">
+          <strong>Rodrigo Gomes</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Pessoal muito atencioso, cafezinho da manhã gostoso, dá para ficar bem à vontade e o melhor para nós foi ser muito bem recebidos com nossos pets. Recomendo muito!”</p>
+        <div class="rev-foot">
+          <strong>Sandra Sanhueza</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reservar" class="res-sec">
+  <div class="container res-grid">
+    <div class="form-box">
+      <h3>Reserve direto e economize</h3>
+      <p>Evite comissões de aplicativos: consulte datas e garanta a melhor tarifa direto pelo WhatsApp.</p>
+      <form id="bookForm">
+        <div class="field">
+          <label for="checkin">Check-in / Check-out aproximado</label>
+          <input id="checkin" type="text" placeholder="Ex.: 18 a 20 de Janeiro" />
+        </div>
+        <div class="field">
+          <label for="hospedes">Quantidade de hóspedes / perfil</label>
+          <select id="hospedes">
+            <option value="1 pessoa (Suíte Individual)">1 pessoa (Suíte Individual)</option>
+            <option value="2 pessoas (Suíte Casal)">2 pessoas (Suíte Casal)</option>
+            <option value="2 pessoas (Duas camas / Dupla)">2 pessoas (Dupla)</option>
+            <option value="Família / Grupo">Família / Grupo</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="obs">Observação (pet, estacionamento, café)</label>
+          <input id="obs" type="text" placeholder="Ex.: Vou de carro / levo pet pequeno" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Consultar tarifa direta no WhatsApp</button>
+      </form>
+    </div>
+
+    <div class="loc-panel">
+      <h3>Localização &amp; Contato Direto</h3>
+      <div class="loc-item">
+        <small>Endereço</small>
+        R. Duque de Caxias, 606 — Centro<br />Uberlândia - MG, 38400-142
+      </div>
+      <div class="loc-item">
+        <small>Pontos próximos</small>
+        Teatro Rondon Pacheco • Praça Tubal Vilela • Terminal Central • Av. Afonso Pena
+      </div>
+      <div class="loc-item">
+        <small>WhatsApp Reservas</small>
+        (34) 99996-2380
+      </div>
+      <div style="margin-top:22px">
+        <a class="btn btn-outline" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20saber%20valores%20e%20disponibilidade%20nas%20Su%C3%ADtes%20Central%20Udi.">
+          Falar direto no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    Suítes Central Udi (antigo Hostel Central UDI) • R. Duque de Caxias, 606 - Centro, Uberlândia - MG • (34) 99996-2380
+  </div>
+</footer>
+
+<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20consultar%20disponibilidade%20nas%20Su%C3%ADtes%20Central%20Udi.">
+  WhatsApp Reservas
+</a>
+
+<script>
+document.getElementById('bookForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const dt = document.getElementById('checkin').value.trim();
+  const h = document.getElementById('hospedes').value;
+  const obs = document.getElementById('obs').value.trim();
+  let msg = `Olá! Gostaria de consultar disponibilidade e tarifa direta no *Suítes Central Udi* para *${h}*`;
+  if (dt) msg += ` (${dt})`;
+  if (obs) msg += `. Obs.: ${obs}`;
+  msg += '.';
+  window.open('https://wa.me/5534999962380?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+});
+</script>
+
+</body>
+</html>
