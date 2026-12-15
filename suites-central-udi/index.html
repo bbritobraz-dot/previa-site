@@ -1,250 +1,596 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suítes Central · Hospedagem no Centro de Uberlândia</title>
-<meta name="description" content="Suítes privativas a 2 minutos da Praça Tubal Vilela, no Centro de Uberlândia. Café da manhã, estacionamento com controle, Wi-Fi 600 MB, ar, frigobar e Smart TV na diária. Reserve direto, sem taxa de aplicativo.">
-<meta property="og:title" content="Suítes Central · Centro de Uberlândia">
-<meta property="og:description" content="Tudo o que um hotel tem. Mais simples e mais barato. Café e estacionamento inclusos.">
-<meta property="og:image" content="https://bbritobraz-dot.github.io/previa-site/suites-central-udi/img/f-copa.jpg">
-<meta name="theme-color" content="#111827">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--noite:#111827;--noite-2:#1c2538;--laranja:#f28a1d;--laranja-2:#ffad4d;--azul:#2f6fe0;--papel:#f7f2e8;--tinta:#1b1f2a;--cinza:#6b7080}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--tinta);background:var(--papel);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.placa{font-family:"Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suítes Central | Tudo de um hotel com mais simplicidade e menor preço — Uberlândia - MG</title>
+  <meta name="description" content="Suítes Central a 2 minutos da Praça Tubal Vilela no Centro de Uberlândia - MG. Suítes 100% privativas com café da manhã e estacionamento privativo exclusivo com controle, frigobar, Smart TV, ar-condicionado e Wi-Fi 600 MB." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0F1A2B" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Suítes Central",
+    "alternateName": "Antigo Hostel Central UDI",
+    "telephone": "+55 34 99996-2380",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Duque de Caxias, 606 - Centro",
+      "addressLocality": "Uberlândia",
+      "addressRegion": "MG",
+      "postalCode": "38400-142",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "51"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #0F1A2B;
+      --navy-2: #16263E;
+      --orange: #E66A15;
+      --orange-hover: #CC580B;
+      --gold: #F2A93B;
+      --ivory: #FAF7F2;
+      --sand: #F2ECE2;
+      --white: #FFFFFF;
+      --ink: #171D26;
+      --muted: #586372;
+      --line: #E4DDD2;
+      --wa: #1E9E52;
+      --radius: 18px;
+    }
 
-/* fachada */
-.fachada{background:var(--noite);color:#fff;padding:22px 0 0;overflow:hidden;position:relative}
-.endereco{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#9aa3b8}
-.predio{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:120px;margin:34px 0 18px}
-.predio i{display:block;aspect-ratio:3/4;background:#2a3550;border-radius:2px}
-.predio i.on{background:var(--laranja-2);box-shadow:0 0 14px rgba(255,173,77,.75);animation:luz 5s infinite}
-.predio i.on:nth-child(3n){animation-delay:1.7s}
-.predio i.on:nth-child(5n){animation-delay:3.1s}
-@keyframes luz{0%,100%{opacity:1}48%{opacity:1}50%{opacity:.35}54%{opacity:1}}
-.fachada h1{font-size:clamp(76px,24vw,168px);line-height:.82;font-weight:900}
-.fachada h1 span{color:var(--laranja);display:block}
-.slogan{font-size:clamp(21px,5.4vw,30px);font-weight:600;line-height:1.2;margin-top:22px;max-width:20ch}
-.slogan em{font-style:normal;color:var(--laranja-2)}
-.pino{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--noite-2);border:1px solid #2c3852;border-radius:999px;padding:9px 16px 9px 12px;font-weight:600;font-size:15px}
-.pino svg{width:18px;height:18px;color:var(--laranja)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--laranja);color:#1a1207;text-decoration:none;font-weight:700;font-size:18px;padding:17px 26px;border-radius:12px;margin-top:28px;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
-.btn:hover{background:var(--laranja-2);transform:translateY(-1px)}
-.calcada{height:64px;margin-top:56px;background:repeating-linear-gradient(90deg,#1c2538 0 46px,#151d2e 46px 50px);border-top:4px solid var(--laranja)}
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--ivory); color: var(--ink); line-height: 1.65;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    h1, h2, h3, .sora { font-family: 'Sora', sans-serif; line-height: 1.15; letter-spacing: -0.02em; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
-/* comanda */
-.comanda-sec{padding:64px 0}
-.titulo{font-size:clamp(40px,11vw,64px);line-height:.9;font-weight:900;color:var(--noite)}
-.sub{color:var(--cinza);margin-top:10px;max-width:40ch}
-.comanda{margin-top:30px;background:#fff;max-width:520px;padding:28px 22px 24px;font-family:"IBM Plex Mono",monospace;font-size:14.5px;position:relative;box-shadow:0 18px 40px rgba(17,24,39,.12);
-  -webkit-mask:radial-gradient(circle 7px at 50% 0,#0000 98%,#000) 0 0/18px 51% repeat-x,radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 0 100%/18px 51% repeat-x;
-          mask:radial-gradient(circle 7px at 50% 0,#0000 98%,#000) 0 0/18px 51% repeat-x,radial-gradient(circle 7px at 50% 100%,#0000 98%,#000) 0 100%/18px 51% repeat-x}
-.comanda h3{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-align:center;font-weight:600}
-.comanda .cab{text-align:center;color:var(--cinza);font-size:12.5px;margin-top:4px}
-.comanda hr{border:0;border-top:2px dashed #cfd3dc;margin:16px 0}
-.linha{display:flex;align-items:baseline;gap:6px;padding:5px 0}
-.linha span:first-child{flex-shrink:1}
-.linha .pts{flex:1;border-bottom:2px dotted #c5c9d2;transform:translateY(-4px);min-width:16px}
-.linha b{font-weight:600;color:#16803c;white-space:nowrap}
-.linha.zero b{color:var(--tinta)}
-.total{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15.5px}
-.total b{color:var(--laranja);text-align:right}
-.comanda a{display:block;text-align:center;margin-top:18px;font-weight:600;color:var(--azul)}
+    /* Top notice */
+    .top-bar {
+      background: var(--navy); color: #E4ECF5; font-size: 0.82rem;
+      text-align: center; padding: 8px 14px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar strong { color: var(--gold); }
 
-/* carro */
-.carro{background:var(--azul);color:#fff;padding:60px 0}
-.carro .wrap{display:grid;gap:24px;align-items:center}
-.controle{width:108px;height:108px;border-radius:16px;background:#fff;color:var(--azul);display:grid;place-items:center;font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:86px;line-height:1;box-shadow:0 0 0 6px var(--azul),0 0 0 9px #fff}
-.carro h2{font-size:clamp(38px,10vw,60px);line-height:.92;font-weight:900}
-.carro p{margin-top:12px;font-size:18px;max-width:38ch;color:#e3ebff}
+    /* Header */
+    .header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 247, 242, 0.94); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 72px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 11px;
+      background: linear-gradient(135deg, var(--navy), #1C3F73);
+      color: var(--gold); display: grid; place-items: center; flex-shrink: 0;
+      border: 1px solid rgba(230, 106, 21, 0.45);
+    }
+    .brand-text strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.08rem; color: var(--navy); line-height: 1.1; }
+    .brand-text span { display: block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); font-weight: 700; margin-top: 2px; }
+    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.91rem; color: var(--muted); font-weight: 500; }
+    .nav a:hover { color: var(--navy); }
+    @media (max-width: 840px) { .nav a:not(.btn) { display: none; } }
 
-/* fotos */
-.fotos{padding:64px 0 40px}
-.mural{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px;margin-top:28px}
-.mural figure{background:#fff;padding:8px 8px 10px;box-shadow:0 8px 20px rgba(17,24,39,.1);transform:rotate(var(--r,0deg))}
-.mural figure:nth-child(1){grid-column:1/-1;--r:-1deg}
-.mural figure:nth-child(2){--r:1.5deg}.mural figure:nth-child(3){--r:-1.5deg}
-.mural figure:nth-child(4){--r:1deg}.mural figure:nth-child(5){--r:-.8deg}
-.mural img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.mural figure:nth-child(1) img{aspect-ratio:2/1}
-.mural figcaption{font-size:13.5px;font-weight:600;margin-top:7px;color:#3b4050}
-.obs{font-size:14px;color:var(--cinza);margin-top:18px}
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-family: 'Sora', sans-serif; font-weight: 600; font-size: 0.92rem;
+      transition: all 0.22s ease; cursor: pointer; border: 0;
+    }
+    .btn-primary { background: var(--orange); color: #fff; }
+    .btn-primary:hover { background: var(--orange-hover); transform: translateY(-2px); }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,0.45); color: #fff; background: rgba(15,26,43,0.45); }
+    .btn-outline:hover { border-color: #fff; background: rgba(15,26,43,0.75); }
+    .btn-sm { padding: 9px 17px; font-size: 0.84rem; }
 
-/* hospedes */
-.hospedes{padding:40px 0 64px}
-.nota{display:flex;align-items:center;gap:14px;margin-top:18px}
-.nota b{font-family:"Big Shoulders Display",sans-serif;font-size:64px;line-height:1;color:var(--noite)}
-.nota span{color:var(--cinza);font-size:15px;line-height:1.3}
-.nota .estrelas{color:var(--laranja);letter-spacing:2px;font-size:18px}
-.avals{display:grid;gap:16px;margin-top:26px}
-.aval{border-top:3px solid var(--noite);padding-top:14px}
-.aval p{font-size:18px;line-height:1.45}
-.aval cite{display:block;font-style:normal;font-weight:700;margin-top:8px;font-size:14px;color:var(--cinza)}
+    /* Hero */
+    .hero {
+      position: relative; min-height: 86svh; display: flex; align-items: flex-end;
+      padding: 88px 0 64px; overflow: hidden; background: var(--navy); color: #fff;
+    }
+    .hero-bg { position: absolute; inset: 0; background: url('img/hero.jpg') center/cover no-repeat; }
+    .hero::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(15,26,43,0.46) 0%, rgba(15,26,43,0.44) 36%, rgba(15,26,43,0.93) 86%, var(--navy) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 760px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(15,26,43,0.78); border: 1px solid rgba(242,169,59,0.48);
+      backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px;
+      font-size: 0.83rem; color: #F9F3EA; margin-bottom: 18px;
+    }
+    .stars { color: #F5B942; letter-spacing: 1px; }
+    .hero h1 { font-size: clamp(2.1rem, 4.9vw, 3.6rem); font-weight: 800; margin-bottom: 16px; }
+    .hero h1 span { color: var(--gold); }
+    .hero p { font-size: clamp(1rem, 1.6vw, 1.13rem); color: #E4EAF2; max-width: 58ch; margin-bottom: 26px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* reserva */
-.reserva{background:var(--noite);color:#fff;padding:64px 0 110px}
-.reserva .titulo{color:#fff}
-.reserva .sub{color:#aab2c5}
-form{min-width:0;display:grid;gap:14px;margin-top:28px;max-width:520px}
-.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label{min-width:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#aab2c5;font-weight:600;display:grid;gap:6px}
-input,select{font:inherit;font-size:17px;color:#fff;background:var(--noite-2);border:1px solid #33405e;border-radius:10px;padding:13px 12px;width:100%;min-width:0;max-width:100%;color-scheme:dark;-webkit-appearance:none;appearance:none}
-form .btn{margin-top:6px;width:100%}
-.contato{display:grid;gap:16px;margin-top:44px;color:#c7cedd;font-size:16px}
-.contato b{display:block;color:var(--laranja-2);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
-.contato a{color:#fff}
-.rodape{margin-top:40px;font-size:12px;color:#6f7891}
+    /* Trust strip */
+    .trust { background: var(--navy); color: #fff; padding: 22px 0 34px; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    @media (max-width: 760px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+    .trust-card {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.11);
+      border-radius: 14px; padding: 16px;
+    }
+    .trust-card strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.15rem; color: var(--gold); line-height: 1.2; margin-bottom: 4px; }
+    .trust-card span { font-size: 0.83rem; color: #C9D4E2; }
 
-.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--laranja);color:#1a1207;border-radius:14px;padding:8px 8px 8px 16px;box-shadow:0 12px 30px rgba(0,0,0,.3);transform:translateY(150%);transition:transform .3s}
-.barra.on{transform:none}
-.barra span{font-weight:700;font-size:15px;line-height:1.2}
-.barra a{background:var(--noite);color:#fff;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:10px;font-size:15px;white-space:nowrap}
+    section { padding: 74px 0; }
+    .eyebrow {
+      display: inline-block; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); margin-bottom: 8px;
+    }
+    .sec-head { max-width: 660px; margin-bottom: 36px; }
+    .sec-head h2 { font-size: clamp(1.85rem, 3.8vw, 2.65rem); color: var(--navy); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
 
-@media (min-width:860px){
-  .fachada .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end}
-  .comanda-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-  .comanda{margin-top:0}
-  .carro .wrap{grid-template-columns:auto 1fr;gap:40px}
-  .mural{grid-template-columns:repeat(3,1fr)}
-  .mural figure:nth-child(1){grid-column:span 2;grid-row:span 2}
-  .mural figure:nth-child(1) img{aspect-ratio:auto;height:calc(100% - 26px)}
-  .avals{grid-template-columns:repeat(3,1fr);gap:28px}
-  .reserva .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-  .barra{display:none}
-}
-</style>
+    /* Evolution + All Inclusive Highlights */
+    .evolution-box {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 28px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+      box-shadow: 0 14px 34px rgba(15,26,43,0.05); margin-bottom: 40px;
+    }
+    @media (max-width: 820px) { .evolution-box { grid-template-columns: 1fr; } }
+    .evolution-box h3 { font-size: 1.45rem; color: var(--navy); margin-bottom: 10px; }
+    .evolution-box p { color: var(--muted); font-size: 0.94rem; }
+    .ev-pills { display: grid; gap: 10px; }
+    .ev-pill {
+      background: var(--sand); border-radius: 12px; padding: 12px 15px;
+      font-size: 0.9rem; font-weight: 600; color: var(--navy); display: flex; align-items: center; gap: 10px;
+    }
+    .ev-pill span { color: var(--orange); font-weight: 800; }
+
+    /* Suites cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    @media (max-width: 880px) { .grid-3 { grid-template-columns: 1fr; } }
+    .suite-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 12px 28px rgba(15,26,43,0.05);
+    }
+    .suite-card .photo { aspect-ratio: 4/3; overflow: hidden; background: #ddd; position: relative; }
+    .suite-card .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .suite-card .tag-priv {
+      position: absolute; top: 12px; left: 12px; background: rgba(15,26,43,0.88); color: #fff;
+      font-size: 0.74rem; font-weight: 600; padding: 5px 11px; border-radius: 999px;
+    }
+    .suite-card .body { padding: 22px; display: flex; flex-direction: column; flex: 1; gap: 9px; }
+    .suite-card h3 { font-size: 1.22rem; color: var(--navy); }
+    .suite-card p { font-size: 0.92rem; color: var(--muted); flex: 1; }
+    .suite-card .cta { font-size: 0.88rem; font-weight: 700; color: var(--orange); margin-top: 4px; }
+
+    /* Real Photos Gallery */
+    .real-sec { background: var(--navy-2); color: #fff; }
+    .real-sec .sec-head h2 { color: #fff; }
+    .real-sec .sec-head p { color: #C6D1E0; }
+    .real-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    @media (max-width: 880px) { .real-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .real-grid { grid-template-columns: 1fr; } }
+    .real-item {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px; overflow: hidden;
+    }
+    .real-item img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+    .real-item figcaption { padding: 11px 14px; font-size: 0.86rem; font-weight: 600; color: #F4EFE7; }
+
+    /* Tudo Incluso Checklist */
+    .amen-sec { background: var(--sand); border-block: 1px solid var(--line); }
+    .amen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    @media (max-width: 820px) { .amen-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .amen-grid { grid-template-columns: 1fr; } }
+    .amen-box {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px;
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .amen-check {
+      width: 26px; height: 26px; border-radius: 999px; background: rgba(230,106,21,0.12);
+      color: var(--orange); display: grid; place-items: center; font-weight: 800; font-size: 0.85rem; flex-shrink: 0;
+    }
+    .amen-box strong { display: block; font-size: 0.96rem; color: var(--navy); margin-bottom: 3px; }
+    .amen-box span { font-size: 0.85rem; color: var(--muted); }
+
+    /* Reviews */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
+    .rev {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .rev p { font-size: 0.93rem; color: var(--ink); }
+    .rev-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
+    .rev-foot strong { color: var(--navy); }
+
+    /* Direct reservation */
+    .res-sec { background: var(--navy); color: #fff; }
+    .res-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    @media (max-width: 820px) { .res-grid { grid-template-columns: 1fr; } }
+    .form-box {
+      background: var(--white); color: var(--ink); border-radius: var(--radius); padding: 28px;
+    }
+    .form-box h3 { font-size: 1.45rem; color: var(--navy); margin-bottom: 6px; }
+    .form-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--navy); margin-bottom: 5px; }
+    .field input, .field select {
+      width: 100%; padding: 11px 13px; border-radius: 10px;
+      border: 1px solid #D5CEC2; font: inherit; font-size: 0.94rem; background: #FCFBF9;
+    }
+    .loc-panel h3 { font-size: 1.5rem; margin-bottom: 14px; }
+    .loc-item { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); font-size: 0.94rem; color: #DDE6EE; }
+    .loc-item small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 3px; }
+
+    footer {
+      background: #0A111D; color: #9FB0BF; padding: 26px 0;
+      text-align: center; font-size: 0.84rem; border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .wa-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 50;
+      background: var(--wa); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 0.88rem;
+      padding: 13px 18px; border-radius: 999px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.34); display: inline-flex; align-items: center; gap: 8px;
+    }
+  </style>
 </head>
 <body>
 
-<section class="fachada">
-  <div class="wrap">
-    <div>
-      <p class="endereco">Rua Duque de Caxias, 606 · Centro · Uberlândia - MG</p>
-      <div class="predio" aria-hidden="true"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></div>
-      <h1 class="placa">Suítes<span>Central</span></h1>
-    </div>
-    <div>
-      <p class="slogan">Tudo o que um hotel tem. <em>Mais simples e mais barato.</em></p>
-      <p class="pino"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>2 minutos da Praça Tubal Vilela</p><br>
-      <a class="btn" id="cta-hero" href="#reserva">Ver a diária da minha data</a>
-    </div>
-  </div>
-  <div class="calcada" aria-hidden="true"></div>
-</section>
+<div class="top-bar">
+  <strong>Antigo Hostel Central UDI:</strong> agora <strong>100% suítes privativas</strong> com café da manhã e estacionamento inclusos • Reserve direto sem taxa de app
+</div>
 
-<section class="comanda-sec">
-  <div class="wrap">
-    <div>
-      <h2 class="titulo placa">O que vem<br>na diária</h2>
-      <p class="sub">Sem letra miúda e sem taxa de aplicativo. Você fala direto com quem cuida da casa.</p>
-    </div>
-    <div class="comanda" role="list">
-      <h3>SUÍTES CENTRAL</h3>
-      <p class="cab">diária · suíte privativa</p>
-      <hr>
-      <div class="linha"><span>Quarto só seu</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Banheiro privativo, água quente</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Café da manhã</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Estacionamento c/ controle</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Wi-Fi 600 MB</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Ar-condicionado</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Frigobar</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Smart TV</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha"><span>Cama, toalha e sabonete</span><i class="pts"></i><b>INCLUSO</b></div>
-      <div class="linha zero"><span>Taxa de aplicativo</span><i class="pts"></i><b>R$ 0,00</b></div>
-      <hr>
-      <div class="total"><span>TOTAL</span><b>menos que um hotel</b></div>
-      <a href="#reserva">Consultar o valor da sua data →</a>
-    </div>
+<header class="header">
+  <div class="container header-inner">
+    <a href="#" class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 21h18"/>
+          <path d="M5 21V7l7-4 7 4v14"/>
+          <path d="M9 10h2"/>
+          <path d="M13 10h2"/>
+          <path d="M9 14h2"/>
+          <path d="M13 14h2"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <strong>Suítes Central</strong>
+        <span>2 min da Praça Tubal Vilela • Uberlândia</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="#suites">Suítes</a>
+      <a href="#fotos">Nosso espaço</a>
+      <a href="#incluso">Tudo incluso</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20di%C3%A1ria%20nas%20Su%C3%ADtes%20Central%20(tudo%20incluso).">
+        Reservar direto
+      </a>
+    </nav>
   </div>
-</section>
+</header>
 
-<section class="carro">
-  <div class="wrap">
-    <div class="controle" aria-hidden="true">P</div>
-    <div>
-      <h2 class="placa">O carro fica<br>com você.</h2>
-      <p>Estacionamento só para hóspedes — não é rotativo nem aberto ao público. Você recebe o controle do portão e entra e sai na hora que quiser. No Centro, isso vale ouro.</p>
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Suíte privativa confortável no Centro de Uberlândia"></div>
+  <div class="container hero-content">
+    <div class="pill">
+      <span class="stars">★★★★★</span>
+      <span><strong>4,8</strong> no Google (51 avaliações) • Apenas 2 min da Praça Tubal Vilela</span>
     </div>
-  </div>
-</section>
-
-<section class="fotos">
-  <div class="wrap">
-    <h2 class="titulo placa">Como é por dentro</h2>
-    <div class="mural">
-      <figure><img src="img/f-copa.jpg" alt="Copa com mesa e bancada para o café da manhã" loading="lazy"><figcaption>A copa do café da manhã</figcaption></figure>
-      <figure><img src="img/f-suite.jpg" alt="Suíte de casal com frigobar" loading="lazy"><figcaption>Suíte casal</figcaption></figure>
-      <figure><img src="img/f-lounge.jpg" alt="Sala de estar com sofá" loading="lazy"><figcaption>A sala</figcaption></figure>
-      <figure><img src="img/f-patio.jpg" alt="Pátio com plantas e cadeiras" loading="lazy"><figcaption>O pátio</figcaption></figure>
-      <figure><img src="img/f-jardim.jpg" alt="Escada com jardim de plantas" loading="lazy"><figcaption>O verde da casa</figcaption></figure>
-    </div>
-    <p class="obs">Fotos atuais da casa. Depois da reforma, entram as fotos novas das suítes.</p>
-  </div>
-</section>
-
-<section class="hospedes">
-  <div class="wrap">
-    <h2 class="titulo placa">Quem já ficou</h2>
-    <div class="nota"><b>4,8</b><span><span class="estrelas">★★★★★</span><br>51 avaliações no Google<br>(ainda como Hostel Central)</span></div>
-    <div class="avals">
-      <div class="aval"><p>“O quarto super confortável, e o café da manhã delicioso. Os donos são pessoas incrivelmente atenciosas e gentis.”</p><cite>Marilene Vieira</cite></div>
-      <div class="aval"><p>“Localização excelente no centro de Uberlândia. O terraço no topo é simplesmente encantador.”</p><cite>Rodrigo Gomes</cite></div>
-      <div class="aval"><p>“Pessoal muito atencioso, cafezinho da manhã gostoso, dá para ficar bem à vontade.”</p><cite>Sandra Sanhueza</cite></div>
+    <h1>Tudo o que um hotel oferece, com <span>mais simplicidade e menor preço</span>.</h1>
+    <p>
+      Suítes 100% privativas no Centro de Uberlândia — com ar-condicionado, frigobar, banheiro privativo, Smart TV,
+      internet fibra 600 MB, <strong>café da manhã e estacionamento privativo exclusivo inclusos</strong> na diária.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20verificar%20disponibilidade%20e%20tarifa%20direta%20no%20Su%C3%ADtes%20Central.">
+        Consultar tarifa direta no WhatsApp
+      </a>
+      <a class="btn btn-outline" href="#incluso">Ver tudo o que está incluso</a>
     </div>
   </div>
 </section>
 
-<section class="reserva" id="reserva">
-  <div class="wrap">
-    <div>
-      <h2 class="titulo placa">Reserve direto</h2>
-      <p class="sub">Coloque as datas e a gente te responde no WhatsApp com o valor e a disponibilidade.</p>
-      <div class="contato">
-        <div><b>Endereço</b>Rua Duque de Caxias, 606 — Centro<br>Uberlândia - MG · <a href="https://www.google.com/maps/search/?api=1&query=Rua+Duque+de+Caxias,+606+-+Centro,+Uberl%C3%A2ndia+-+MG">abrir no mapa</a></div>
-        <div><b>WhatsApp</b><a href="https://wa.me/5534999962380">(34) 99996-2380</a></div>
+<div class="trust">
+  <div class="container trust-grid">
+    <div class="trust-card">
+      <strong>Garagem Privativa</strong>
+      <span>Exclusiva p/ hóspedes com controle (não é rotativo)</span>
+    </div>
+    <div class="trust-card">
+      <strong>100% Privativo</strong>
+      <span>Banheiro exclusivo, frigobar e zero compartilhado</span>
+    </div>
+    <div class="trust-card">
+      <strong>Café &amp; Wi-Fi 600 MB</strong>
+      <span>Smart TV, ar-condicionado e ducha quente</span>
+    </div>
+    <div class="trust-card">
+      <strong>4,8 ★ no Google</strong>
+      <span>Mesma direção bem avaliada no Airbnb e Booking</span>
+    </div>
+  </div>
+</div>
+
+<section id="suites">
+  <div class="container">
+    <div class="evolution-box">
+      <div>
+        <span class="eyebrow">Antigo Hostel Central • Nova Fase</span>
+        <h3>Agora 100% suítes privativas, com a mesma hospitalidade de sempre</h3>
+        <p>
+          Evoluímos do formato hostel para trabalhar exclusivamente com <strong>suítes privativas</strong>.
+          Mantivemos a mesma direção atenciosa, o café da manhã caprichado e a localização imbatível a 2 minutos
+          da Praça Tubal Vilela — agora com chave individual, banheiro privativo e toda a praticidade de um hotel, pagando menos.
+        </p>
+      </div>
+      <div class="ev-pills">
+        <div class="ev-pill"><span>✓</span> Café da manhã e garagem privativa (com controle) inclusos</div>
+        <div class="ev-pill"><span>✓</span> Frigobar, ar-condicionado, Smart TV e Wi-Fi 600 MB</div>
+        <div class="ev-pill"><span>✓</span> Enxoval completo: cama, toalha de banho e sabonete</div>
       </div>
     </div>
-    <form id="form">
-      <div class="duas">
-        <label>Entrada<input type="date" id="ent" required></label>
-        <label>Saída<input type="date" id="sai" required></label>
-      </div>
-      <label>Quantas pessoas?
-        <select id="pes"><option>1 pessoa</option><option selected>2 pessoas</option><option>3 pessoas</option><option>4 ou mais</option></select>
-      </label>
-      <label>Vai de carro?
-        <select id="car"><option>Sim, vou precisar da vaga</option><option>Não</option></select>
-      </label>
-      <button class="btn" type="submit">Ver valor no WhatsApp</button>
-    </form>
+
+    <div class="sec-head">
+      <span class="eyebrow">Acomodações Privativas</span>
+      <h2>Conforto real para trabalho, viagem ou descanso</h2>
+      <p>Quartos individuais, casal e opções sob consulta — sempre com privacidade total.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/hero.jpg" alt="Suíte Casal Privativa" />
+          <span class="tag-priv">100% Privativa</span>
+        </div>
+        <div class="body">
+          <h3>Suíte Casal</h3>
+          <p>Cama confortável, ar-condicionado, Smart TV, Wi-Fi 600 MB, roupa de cama, toalhas e banheiro exclusivo.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20Su%C3%ADte%20Casal%20no%20Su%C3%ADtes%20Central.">Consultar disponibilidade →</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/suite-work.jpg" alt="Suíte Executiva Individual ou Dupla" />
+          <span class="tag-priv">Trabalho &amp; Provas</span>
+        </div>
+        <div class="body">
+          <h3>Suíte Individual / Dupla</h3>
+          <p>Ideal para quem vem a Uberlândia a trabalho ou estudo: internet 600 MB estável, climatização e silêncio.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20Su%C3%ADte%20Individual%20ou%20Dupla.">Consultar disponibilidade →</a>
+        </div>
+      </article>
+
+      <article class="suite-card">
+        <div class="photo">
+          <img src="img/banheiro.jpg" alt="Banheiro privativo em todas as suítes" />
+          <span class="tag-priv">Banheiro Exclusivo</span>
+        </div>
+        <div class="body">
+          <h3>Banheiro Privativo &amp; Enxoval</h3>
+          <p>Chuveiro elétrico quente, toalha de banho, roupa de cama e sabonete já incluídos — é só chegar e descansar.</p>
+          <a class="cta" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20saber%20valores%20diretos%20com%20caf%C3%A9%20e%20estacionamento%20inclusos.">Pedir cotação direta →</a>
+        </div>
+      </article>
+    </div>
   </div>
-  <div class="wrap"><p class="rodape">Prévia de site feita pela RUNA com as informações públicas e as fotos enviadas pelo Kaká.</p></div>
 </section>
 
-<div class="barra" id="barra"><span>Suítes Central<br><small style="font-weight:500">café e vaga inclusos</small></span><a href="#reserva">Ver diária</a></div>
+<section id="fotos" class="real-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Conheça por dentro</span>
+      <h2>Ambientes reais na Rua Duque de Caxias, 606</h2>
+      <p>Estrutura funcional, limpa e acolhedora para você se sentir em casa no Centro de Uberlândia.</p>
+    </div>
+
+    <div class="real-grid">
+      <figure class="real-item">
+        <img src="img/real-suite.jpg" alt="Suíte privativa real com enxoval preparado" />
+        <figcaption>Suíte privativa preparada</figcaption>
+      </figure>
+      <figure class="real-item">
+        <img src="img/real-cafe.jpg" alt="Área de café da manhã e refeições" />
+        <figcaption>Espaço café &amp; refeições</figcaption>
+      </figure>
+      <figure class="real-item">
+        <img src="img/real-lounge.jpg" alt="Sala de estar acolhedora e cozinha de apoio" />
+        <figcaption>Lounge &amp; cozinha de apoio</figcaption>
+      </figure>
+      <figure class="real-item">
+        <img src="img/real-patio.jpg" alt="Pátio arejado com jardim" />
+        <figcaption>Pátio aconchegante com verde</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="incluso" class="amen-sec">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Custo-Benefício Imbatível</span>
+      <h2>O que já está incluso na sua diária</h2>
+      <p>Tudo que um hotel entrega de essencial, sem burocracia e com economia real.</p>
+    </div>
+
+    <div class="amen-grid">
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Café da manhã incluso</strong>
+          <span>Comece o dia bem alimentado antes dos seus compromissos no Centro.</span>
+        </div>
+      </div>
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Estacionamento privativo exclusivo</strong>
+          <span>Não é rotativo nem aberto ao público: você fica com o controle para entrar e sair quando quiser.</span>
+        </div>
+      </div>
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Internet fibra 600 MB</strong>
+          <span>Wi-Fi ultrarrápido e estável em todas as suítes para trabalhar ou estudar.</span>
+        </div>
+      </div>
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Frigobar, Ar &amp; Smart TV</strong>
+          <span>Todas as suítes equipadas com frigobar, ar-condicionado e Smart TV no quarto.</span>
+        </div>
+      </div>
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Banheiro privativo &amp; chuveiro quente</strong>
+          <span>Chuveiro elétrico quente e uso exclusivo apenas para você.</span>
+        </div>
+      </div>
+      <div class="amen-box">
+        <div class="amen-check">✓</div>
+        <div>
+          <strong>Enxoval completo &amp; sabonete</strong>
+          <span>Roupa de cama limpa, toalha de banho e sabonete prontos na chegada.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Reputação no Centro</span>
+      <h2>4,8 ★ no Google (51 avaliações)</h2>
+      <p>Avaliações reais de hóspedes que aprovaram o atendimento da nossa equipe.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Minha estadia foi maravilhosa! Desde o momento em que cheguei, me senti muito bem-vinda e acolhida. O quarto super confortável, e o café da manhã delicioso. Os donos são pessoas incrivelmente atenciosas e gentis.”</p>
+        <div class="rev-foot">
+          <strong>Marilene Vieira</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Lugar incrível, com uma atmosfera acolhedora e equipe extremamente receptiva. Localização excelente no centro de Uberlândia. O terraço no topo é simplesmente encantador e fez toda a diferença na experiência.”</p>
+        <div class="rev-foot">
+          <strong>Rodrigo Gomes</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Pessoal muito atencioso, cafezinho da manhã gostoso, dá para ficar bem à vontade e o melhor para nós foi ser muito bem recebidos com nossos pets. Recomendo muito!”</p>
+        <div class="rev-foot">
+          <strong>Sandra Sanhueza</strong>
+          <span>Google • 5/5</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="reservar" class="res-sec">
+  <div class="container res-grid">
+    <div class="form-box">
+      <h3>Reserve direto pelo menor preço</h3>
+      <p>Fale direto com a administração sem taxas de aplicativo e confirme sua suíte privativa.</p>
+      <form id="bookForm">
+        <div class="field">
+          <label for="checkin">Check-in / Check-out aproximado</label>
+          <input id="checkin" type="text" placeholder="Ex.: 18 a 20 de Janeiro" />
+        </div>
+        <div class="field">
+          <label for="hospedes">Perfil da hospedagem</label>
+          <select id="hospedes">
+            <option value="1 pessoa (Suíte Individual)">1 pessoa (Suíte Individual)</option>
+            <option value="2 pessoas (Suíte Casal)">2 pessoas (Suíte Casal)</option>
+            <option value="2 pessoas (Suíte Dupla)">2 pessoas (Suíte Dupla)</option>
+            <option value="Família / Empresa">Família / Empresa</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="obs">Observações (estacionamento, pet, horários)</label>
+          <input id="obs" type="text" placeholder="Ex.: Vou precisar de vaga / chego à noite" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Consultar diária no WhatsApp</button>
+      </form>
+    </div>
+
+    <div class="loc-panel">
+      <h3>Localização &amp; Contato Direto</h3>
+      <div class="loc-item">
+        <small>Endereço</small>
+        Rua Duque de Caxias, 606 — Centro<br />Uberlândia - MG, 38400-142
+      </div>
+      <div class="loc-item">
+        <small>Pontos próximos</small>
+        A 2 minutos da Praça Tubal Vilela • Teatro Rondon Pacheco • Terminal Central • Bares e restaurantes
+      </div>
+      <div class="loc-item">
+        <small>WhatsApp Reservas</small>
+        (34) 99996-2380
+      </div>
+      <div style="margin-top:22px">
+        <a class="btn btn-outline" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Gostaria%20de%20saber%20valores%20e%20disponibilidade%20nas%20Su%C3%ADtes%20Central.">
+          Falar direto no WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    Suítes Central (antigo Hostel Central UDI) • R. Duque de Caxias, 606 - Centro, Uberlândia - MG • (34) 99996-2380
+  </div>
+</footer>
+
+<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/5534999962380?text=Ol%C3%A1!%20Quero%20consultar%20disponibilidade%20nas%20Su%C3%ADtes%20Central.">
+  WhatsApp Reservas
+</a>
 
 <script>
-const f=d=>d?d.split('-').reverse().join('/'):'';
-document.getElementById('form').addEventListener('submit',e=>{
+document.getElementById('bookForm').addEventListener('submit', function(e) {
   e.preventDefault();
-  const t=`Oi! Vi o site da Suítes Central. Queria saber o valor e a disponibilidade:\n• Entrada: ${f(ent.value)}\n• Saída: ${f(sai.value)}\n• ${pes.value}\n• Carro: ${car.value}`;
-  location.href='https://wa.me/5534999962380?text='+encodeURIComponent(t);
+  const dt = document.getElementById('checkin').value.trim();
+  const h = document.getElementById('hospedes').value;
+  const obs = document.getElementById('obs').value.trim();
+  let msg = `Olá! Gostaria de consultar disponibilidade e tarifa direta no *Suítes Central* para *${h}*`;
+  if (dt) msg += ` (${dt})`;
+  if (obs) msg += `. Obs.: ${obs}`;
+  msg += '.';
+  window.open('https://wa.me/5534999962380?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
-const hoje=new Date().toISOString().slice(0,10);ent.min=hoje;sai.min=hoje;
-ent.addEventListener('change',()=>{sai.min=ent.value;if(sai.value<ent.value)sai.value=''});
-const barra=document.getElementById('barra'),cta=document.getElementById('cta-hero'),fim=document.getElementById('reserva');
-function at(){barra.classList.toggle('on',cta.getBoundingClientRect().bottom<0&&fim.getBoundingClientRect().top>innerHeight*.6)}
-addEventListener('scroll',at,{passive:true});at();
 </script>
+
 </body>
 </html>
