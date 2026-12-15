@@ -1,465 +1,227 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mayara Malaquias | Nutricionista em Uberlândia - MG — Emagrecimento sem restrição</title>
-  <meta name="description" content="Nutricionista Mayara Malaquias no Morada da Colina em Uberlândia - MG. Emagrecimento sem restrição cuidando do músculo, acompanhamento para análogos de GLP-1 e pré/pós cirurgia plástica. Nota 5,0 no Google." />
-  <meta name="robots" content="noindex" />
-  <meta name="theme-color" content="#1F2A56" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "Mayara Malaquias Nutricionista",
-    "sameAs": ["https://www.instagram.com/mayaramalaquias.nutri/"],
-    "telephone": "+55 34 99108-5276",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. dos Vinhedos, 21 - Morada da Colina",
-      "addressLocality": "Uberlândia",
-      "addressRegion": "MG",
-      "postalCode": "38411-159",
-      "addressCountry": "BR"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "8"
-    }
-  }
-  </script>
-  <style>
-    :root {
-      --blue: #1F2A56;
-      --blue-mid: #334896;
-      --blue-deep: #151D3D;
-      --lilac: #7C5CBA;
-      --lilac-soft: #EDE7FA;
-      --pink: #D95B8A;
-      --pink-hover: #C04775;
-      --pink-soft: #FCEAF1;
-      --cream: #F8F7FC;
-      --sand: #F1EEFA;
-      --white: #FFFFFF;
-      --ink: #1B1E2E;
-      --muted: #565B73;
-      --line: #E3DDF2;
-      --wa: #1E9E52;
-      --radius: 20px;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mayara Malaquias · Nutricionista em Uberlândia</title>
+<meta name="description" content="Emagrecimento sem terrorismo nutricional e sem perder músculo. Acompanhamento para quem usa GLP-1 e pré e pós-cirurgia plástica. Consultório no Morada da Colina, Uberlândia - MG.">
+<meta property="og:title" content="Mayara Malaquias · Nutricionista em Uberlândia">
+<meta property="og:description" content="Emagrecer comendo comida de verdade, sem perder músculo.">
+<meta property="og:image" content="https://bbritobraz-dot.github.io/previa-site/mayara-malaquias-nutricionista/img/mayara-consultorio.jpg">
+<meta name="theme-color" content="#262a63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#262a63; --azul-2:#3b3f86;
+  --lilas:#b9a6ea; --lilas-claro:#efe9fb; --lilas-fundo:#f8f5fd;
+  --rosa:#e46a9c; --rosa-claro:#fde7f0;
+  --tinta:#1d1f3d; --suave:#5c5f80;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--lilas-fundo);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.serif{font-family:Fraunces,Georgia,serif}
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--cream); color: var(--ink); line-height: 1.65;
-      -webkit-font-smoothing: antialiased; overflow-x: hidden;
-    }
-    h1, h2, h3, .serif { font-family: 'Sora', 'Plus Jakarta Sans', sans-serif; line-height: 1.15; letter-spacing: -0.02em; }
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+/* topo */
+header{padding:18px 0}
+header .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.marca{font-family:Fraunces,serif;font-style:italic;font-weight:600;font-size:22px;color:var(--azul);text-decoration:none;line-height:1.1}
+.marca small{display:block;font-family:Figtree,sans-serif;font-style:normal;font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rosa);margin-top:3px}
+.topo-link{font-weight:600;font-size:15px;color:var(--azul);text-decoration:none;border-bottom:2px solid var(--rosa);padding-bottom:2px;white-space:nowrap}
 
-    /* Header */
-    .header {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(248, 247, 252, 0.94); backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
-    }
-    .header-inner {
-      display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 74px;
-    }
-    .brand { display: inline-flex; align-items: center; gap: 11px; }
-    .brand-avatar {
-      width: 44px; height: 44px; border-radius: 999px; overflow: hidden;
-      border: 2px solid var(--pink); flex-shrink: 0; background: var(--blue);
-    }
-    .brand-avatar img { width: 100%; height: 100%; object-fit: cover; }
-    .brand-text strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.12rem; color: var(--blue); line-height: 1.1; }
-    .brand-text span { display: block; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lilac); font-weight: 700; margin-top: 2px; }
-    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.91rem; color: var(--muted); font-weight: 500; }
-    .nav a:hover { color: var(--blue); }
-    @media (max-width: 840px) { .nav a:not(.btn) { display: none; } }
+/* hero */
+.hero{padding:10px 0 56px}
+.hero .wrap{display:grid;gap:34px}
+.foto-hero{position:relative;max-width:420px}
+.foto-hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:28px}
+.selo{position:absolute;right:-8px;bottom:26px;background:var(--rosa);color:#fff;border-radius:999px;padding:14px 20px;transform:rotate(-6deg);box-shadow:0 10px 24px rgba(228,106,156,.35);text-align:center;line-height:1}
+.selo b{font-family:Fraunces,serif;font-size:34px;display:block;letter-spacing:-.02em}
+.selo span{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(36px,8.6vw,60px);line-height:1.02;letter-spacing:-.025em;color:var(--azul)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rosa)}
+.hero p.lead{margin-top:18px;font-size:18px;color:var(--suave);max-width:34ch}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 26px;border-radius:16px;margin-top:26px;transition:transform .15s,background .15s}
+.btn:hover{background:var(--azul-2);transform:translateY(-1px)}
+.btn svg{width:20px;height:20px}
+.onde{margin-top:14px;font-size:14px;color:var(--suave)}
 
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 13px 22px; border-radius: 999px; font-family: 'Sora', sans-serif; font-weight: 600; font-size: 0.91rem;
-      transition: all 0.22s ease; cursor: pointer; border: 0;
-    }
-    .btn-primary { background: linear-gradient(135deg, var(--pink), var(--lilac)); color: #fff; box-shadow: 0 8px 22px rgba(124, 92, 186, 0.26); }
-    .btn-primary:hover { filter: brightness(1.06); transform: translateY(-2px); }
-    .btn-sage { background: var(--blue); color: #fff; }
-    .btn-sage:hover { background: var(--blue-mid); }
-    .btn-outline { border: 1.5px solid rgba(255,255,255,0.48); color: #fff; background: rgba(21,29,61,0.42); }
-    .btn-outline:hover { border-color: #fff; background: rgba(21,29,61,0.72); }
-    .btn-sm { padding: 9px 17px; font-size: 0.84rem; }
+/* conversa */
+.conversa{background:var(--azul);color:#fff;padding:64px 0;border-radius:36px 36px 0 0}
+.conversa h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(28px,6.4vw,42px);line-height:1.08;letter-spacing:-.015em;max-width:18ch}
+.conversa .dica{color:#c9c6ee;margin-top:10px;font-size:16px;max-width:42ch}
+.chat{margin-top:34px;display:grid;gap:30px}
+.par{display:grid;gap:10px}
+.bolha{max-width:88%;padding:14px 18px;border-radius:20px;font-size:16.5px;line-height:1.45}
+a.bolha-eu{justify-self:end;background:var(--rosa-claro);color:var(--tinta);border-bottom-right-radius:6px;text-decoration:none;font-weight:600;position:relative;transition:transform .15s}
+a.bolha-eu:hover{transform:translateY(-2px)}
+a.bolha-eu::after{content:"Enviar pra Mayara →";display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--rosa)}
+.bolha-ela{justify-self:start;background:#fff;color:var(--tinta);border-bottom-left-radius:6px}
+.bolha-ela small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--lilas);margin-bottom:4px;color:#7d6bc4}
 
-    /* Hero */
-    .hero {
-      position: relative; min-height: 86svh; display: flex; align-items: flex-end;
-      padding: 88px 0 64px; overflow: hidden; background: var(--blue-deep); color: #fff;
-    }
-    .hero-bg { position: absolute; inset: 0; background: url('img/hero.jpg') center/cover no-repeat; }
-    .hero::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(160deg, rgba(31,42,86,0.56) 0%, rgba(124,92,186,0.36) 42%, rgba(21,29,61,0.93) 86%, var(--blue-deep) 100%);
-    }
-    .hero-content { position: relative; z-index: 2; max-width: 750px; }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(21,29,61,0.78); border: 1px solid rgba(217,91,138,0.45);
-      backdrop-filter: blur(8px); padding: 7px 14px; border-radius: 999px;
-      font-size: 0.83rem; color: #F7F4FC; margin-bottom: 18px;
-    }
-    .stars { color: #F5B942; letter-spacing: 1px; }
-    .hero h1 { font-size: clamp(2.1rem, 4.9vw, 3.6rem); font-weight: 800; margin-bottom: 16px; }
-    .hero h1 em { font-style: normal; color: #F3A3C4; }
-    .hero p { font-size: clamp(1rem, 1.6vw, 1.12rem); color: #E4E6F2; max-width: 56ch; margin-bottom: 26px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+/* historia */
+.historia{background:var(--lilas-claro);padding:72px 0}
+.historia .wrap{display:grid;gap:28px;align-items:center}
+.numero{font-family:Fraunces,serif;font-weight:700;font-size:clamp(96px,30vw,190px);line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px var(--azul)}
+.numero span{color:var(--rosa);-webkit-text-stroke:0}
+.historia h2{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:clamp(28px,6vw,38px);color:var(--azul);line-height:1.1}
+.historia p{margin-top:14px;color:var(--suave);max-width:46ch}
 
-    /* Stats */
-    .strip { background: linear-gradient(90deg, var(--blue-deep), #282454); color: #fff; padding: 22px 0 34px; }
-    .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-    @media (max-width: 760px) { .strip-grid { grid-template-columns: repeat(2, 1fr); } }
-    .strip-card {
-      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 14px; padding: 16px;
-    }
-    .strip-card strong { display: block; font-family: 'Sora', sans-serif; font-size: 1.25rem; color: #F3A3C4; line-height: 1.15; margin-bottom: 4px; }
-    .strip-card span { font-size: 0.83rem; color: #D2D6EB; }
+/* fotos */
+.fotos{padding:64px 0 20px}
+.fotos h2,.vozes h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(26px,5.6vw,36px);color:var(--azul);letter-spacing:-.01em}
+.fita{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:22px;padding-bottom:12px;scrollbar-width:none}
+.fita::-webkit-scrollbar{display:none}
+.fita figure{scroll-snap-align:start}
+.fita img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px}
+.fita figcaption{font-size:14px;color:var(--suave);margin-top:8px}
 
-    section { padding: 74px 0; }
-    .eyebrow {
-      display: inline-block; font-size: 0.75rem; font-weight: 700;
-      letter-spacing: 0.14em; text-transform: uppercase; color: var(--pink); margin-bottom: 8px;
-    }
-    .sec-head { max-width: 650px; margin-bottom: 36px; }
-    .sec-head h2 { font-size: clamp(1.85rem, 3.8vw, 2.65rem); color: var(--blue); margin-bottom: 10px; }
-    .sec-head p { color: var(--muted); }
+/* vozes */
+.vozes{padding:56px 0 72px}
+.vozes .nota{font-size:14px;color:var(--suave);margin-top:6px}
+.lista-vozes{display:grid;gap:18px;margin-top:28px}
+blockquote{background:#fff;border-radius:22px;padding:24px 24px 20px;border-left:5px solid var(--lilas)}
+blockquote:nth-child(2){border-left-color:var(--rosa)}
+blockquote:nth-child(3){border-left-color:var(--azul)}
+blockquote p{font-family:Fraunces,serif;font-size:19px;line-height:1.4;color:var(--tinta)}
+blockquote cite{display:block;margin-top:12px;font-style:normal;font-size:14px;font-weight:600;color:var(--suave)}
 
-    /* Specialties */
-    .spec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    @media (max-width: 860px) { .spec-grid { grid-template-columns: 1fr; } }
-    .spec-card {
-      background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--lilac); border-radius: var(--radius);
-      padding: 26px; box-shadow: 0 12px 28px rgba(31,42,86,0.06); display: flex; flex-direction: column; gap: 10px;
-    }
-    .spec-tag {
-      display: inline-block; align-self: flex-start; font-size: 0.74rem; font-weight: 700;
-      background: var(--lilac-soft); color: var(--lilac); padding: 4px 11px; border-radius: 999px;
-    }
-    .spec-card h3 { font-size: 1.28rem; color: var(--blue); }
-    .spec-card p { font-size: 0.93rem; color: var(--muted); flex: 1; }
-    .spec-card a { font-size: 0.88rem; font-weight: 700; color: var(--pink); margin-top: 4px; }
+/* contato */
+.contato{background:var(--azul);color:#fff;padding:64px 0 120px}
+.contato h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(30px,7vw,46px);line-height:1.05;max-width:16ch}
+.contato h2 em{color:var(--lilas);font-weight:500}
+.contato .btn{background:var(--rosa)}
+.contato .btn:hover{background:#d4558a}
+.dados{display:grid;gap:18px;margin-top:36px;font-size:16px;color:#d8d6f3}
+.dados b{display:block;color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.dados a{color:#fff}
+.rodape{margin-top:46px;font-size:12px;color:#8f8fc0}
 
-    /* Story / About */
-    .story-sec { background: linear-gradient(180deg, var(--sand), var(--pink-soft)); border-block: 1px solid var(--line); }
-    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
-    @media (max-width: 840px) { .story-grid { grid-template-columns: 1fr; } }
-    .story-photo {
-      border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #fff; padding: 8px;
-      box-shadow: 0 18px 40px rgba(31,42,86,0.08);
-    }
-    .story-photo img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; }
-    .story-card {
-      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
-    }
-    .author-row { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
-    .author-row img { width: 64px; height: 64px; border-radius: 999px; object-fit: cover; border: 2px solid var(--pink); }
-    .author-row h3 { font-size: 1.35rem; color: var(--blue); }
-    .author-row span { font-size: 0.84rem; color: var(--lilac); font-weight: 600; }
-    .story-card p { font-size: 0.95rem; color: var(--muted); margin-bottom: 14px; }
-    .note-img { font-size: 0.78rem; color: #6E7188; margin-top: 10px; text-align: center; }
+/* barra fixa celular */
+.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--azul);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;box-shadow:0 14px 34px rgba(38,42,99,.35);transform:translateY(140%);transition:transform .3s}
+.barra.on{transform:none}
+.barra span{font-size:14px;line-height:1.25}
+.barra a{background:var(--rosa);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 16px;border-radius:12px;white-space:nowrap}
 
-    /* Reviews */
-    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
-    .rev {
-      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-      padding: 24px; display: flex; flex-direction: column; gap: 12px;
-      box-shadow: 0 10px 26px rgba(31,42,86,0.05);
-    }
-    .rev p { font-size: 0.93rem; color: var(--ink); }
-    .rev-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; }
-    .rev-foot strong { color: var(--blue); }
-
-    /* Contact */
-    .contact-sec { background: linear-gradient(135deg, var(--blue-deep), #2D2659); color: #fff; }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
-    @media (max-width: 820px) { .contact-grid { grid-template-columns: 1fr; } }
-    .form-box {
-      background: var(--white); color: var(--ink); border-radius: var(--radius); padding: 28px;
-    }
-    .form-box h3 { font-size: 1.45rem; color: var(--blue); margin-bottom: 6px; }
-    .form-box p { font-size: 0.9rem; color: var(--muted); margin-bottom: 18px; }
-    .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--blue); margin-bottom: 5px; }
-    .field input, .field select {
-      width: 100%; padding: 11px 13px; border-radius: 10px;
-      border: 1px solid #D7D1EC; font: inherit; font-size: 0.94rem; background: #FBF9FE;
-    }
-    .loc-panel h3 { font-size: 1.5rem; margin-bottom: 14px; }
-    .loc-item { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.14); font-size: 0.94rem; color: #E5E6F5; }
-    .loc-item small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: #F3A3C4; margin-bottom: 3px; }
-
-    footer {
-      background: #101630; color: #A6ABC6; padding: 26px 0;
-      text-align: center; font-size: 0.84rem; border-top: 1px solid rgba(255,255,255,0.08);
-    }
-
-    .wa-float {
-      position: fixed; right: 18px; bottom: 18px; z-index: 50;
-      background: var(--wa); color: #fff; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 0.88rem;
-      padding: 13px 18px; border-radius: 999px;
-      box-shadow: 0 12px 28px rgba(0,0,0,0.3); display: inline-flex; align-items: center; gap: 8px;
-    }
-  </style>
+@media (min-width:860px){
+  .hero{padding:30px 0 80px}
+  .hero .wrap{grid-template-columns:1fr 1.05fr;align-items:center}
+  .foto-hero{order:2;justify-self:end}
+  .chat{grid-template-columns:repeat(3,1fr);gap:22px}
+  .bolha{max-width:100%}
+  .historia .wrap{grid-template-columns:1fr 1fr}
+  .fita{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}
+  .lista-vozes{grid-template-columns:repeat(3,1fr)}
+  .dados{grid-template-columns:repeat(3,1fr)}
+  .barra{display:none}
+}
+</style>
 </head>
 <body>
 
-<header class="header">
-  <div class="container header-inner">
-    <a href="#" class="brand">
-      <div class="brand-avatar">
-        <img src="img/mayara.jpg" alt="Mayara Malaquias Nutricionista" />
-      </div>
-      <div class="brand-text">
-        <strong>Mayara Malaquias</strong>
-        <span>Nutricionista • Uberlândia</span>
-      </div>
-    </a>
-    <nav class="nav">
-      <a href="#atuacao">Como atuo</a>
-      <a href="#sobre">Minha história</a>
-      <a href="#avaliacoes">Depoimentos</a>
-      <a href="#agendar">Consultório</a>
-      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.">
-        Agendar consulta
-      </a>
-    </nav>
+<header>
+  <div class="wrap">
+    <a class="marca" href="#">Mayara Malaquias<small>Nutricionista · Uberlândia</small></a>
+    <a class="topo-link" href="#contato">Agendar</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="hero-bg" role="img" aria-label="Consultório de nutrição acolhedor no Morada da Colina"></div>
-  <div class="container hero-content">
-    <div class="pill">
-      <span class="stars">★★★★★</span>
-      <span><strong>5,0</strong> no Google • Morada da Colina, Uberlândia - MG</span>
+  <div class="wrap">
+    <div class="foto-hero">
+      <img src="img/mayara-consultorio.jpg" alt="Mayara Malaquias no consultório, no Morada da Colina">
+      <div class="selo"><b>−53 kg</b><span>na própria pele</span></div>
     </div>
-    <h1>Emagrecimento real, <em>sem restrição</em> e cuidando da sua massa muscular.</h1>
-    <p>
-      Acompanhamento nutricional humano, sensato e próximo para você recuperar autoestima e saúde —
-      inclusive com suporte estratégico para quem utiliza análogos de GLP-1 ou prepara pré e pós-cirurgia plástica.
-    </p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Quero%20saber%20como%20funciona%20o%20acompanhamento%20nutricional%20e%20hor%C3%A1rios.">
-        Agendar pelo WhatsApp
-      </a>
-      <a class="btn btn-outline" href="#atuacao">Conhecer os atendimentos</a>
-    </div>
-  </div>
-</section>
-
-<div class="strip">
-  <div class="container strip-grid">
-    <div class="strip-card">
-      <strong>–53 kg</strong>
-      <span>Vivência real na própria jornada</span>
-    </div>
-    <div class="strip-card">
-      <strong>5,0 ★ Google</strong>
-      <span>Atendimento elogiado pelo acolhimento</span>
-    </div>
-    <div class="strip-card">
-      <strong>Zero terrorismo</strong>
-      <span>Comer bem sem terrorismo nutricional</span>
-    </div>
-    <div class="strip-card">
-      <strong>Morada da Colina</strong>
-      <span>Av. dos Vinhedos, 21 • Seg a Sex</span>
-    </div>
-  </div>
-</div>
-
-<section id="atuacao">
-  <div class="container">
-    <div class="sec-head">
-      <span class="eyebrow">Especialidades</span>
-      <h2>Nutrição prática, possível e feita pra sua rotina</h2>
-      <p>Planos alimentares personalizados que respeitam sua vida social, seu paladar e sua saúde física e emocional.</p>
-    </div>
-
-    <div class="spec-grid">
-      <article class="spec-card">
-        <span class="spec-tag">Emagrecimento &amp; GLP-1</span>
-        <h3>Emagrecimento com Análogos de GLP-1</h3>
-        <p>Estratégia nutricional específica para potencializar resultados, reduzir desconfortos e preservar massa magra durante o tratamento.</p>
-        <a target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Tenho%20interesse%20em%20acompanhamento%20para%20emagrecimento%20com%20GLP-1.">Consultar agenda →</a>
-      </article>
-
-      <article class="spec-card">
-        <span class="spec-tag">Reeducação Real</span>
-        <h3>Emagrecimento Sem Restrição</h3>
-        <p>Chega de dietas extremas e efeito sanfona: aprenda a comer bem, desinflamar o corpo e construir constância cuidando do músculo.</p>
-        <a target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Quero%20agendar%20consulta%20para%20emagrecimento%20e%20reeduca%C3%A7%C3%A3o.">Consultar agenda →</a>
-      </article>
-
-      <article class="spec-card">
-        <span class="spec-tag">Cirurgia Plástica</span>
-        <h3>Pré e Pós-Operatório</h3>
-        <p>Suporte nutricional direcionado para preparar seu corpo antes da cirurgia e favorecer cicatrização, imunidade e recuperação no pós.</p>
-        <a target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Vou%20passar%20por%20cirurgia%20pl%C3%A1stica%20e%20busco%20acompanhamento%20pr%C3%A9%20e%20p%C3%B3s.">Consultar agenda →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="sobre" class="story-sec">
-  <div class="container story-grid">
-    <div class="story-photo">
-      <img src="img/refeicao.jpg" alt="Alimentação equilibrada e saborosa sem terrorismo nutricional" />
-      <p class="note-img">* Imagens ilustrativas de prévia — no ar, colocamos as fotos reais do seu consultório e materiais.</p>
-    </div>
-
-    <div class="story-card">
-      <div class="author-row">
-        <img src="img/mayara.jpg" alt="Mayara Malaquias" />
-        <div>
-          <h3>Mayara Malaquias</h3>
-          <span>@mayaramalaquias.nutri • –53 kg na prática</span>
-        </div>
-      </div>
-      <p>
-        <strong>“Sou meu melhor caso: –53 kg.”</strong> Além da formação técnica em nutrição, eu vivi na pele os desafios
-        de transformar a relação com o espelho e com a comida sem cair em proibições impossíveis.
-      </p>
-      <p>
-        No consultório no Morada da Colina, em Uberlândia, meu foco é estar perto de verdade — tirando dúvidas,
-        ajustando a rota e celebrando cada passo com você até a constância virar hábito natural.
-      </p>
-      <a class="btn btn-sage" target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o.">
+    <div>
+      <h1>Emagrecer comendo <em>comida de verdade.</em> Sem terrorismo e sem perder músculo.</h1>
+      <p class="lead">Acompanhamento nutricional no Morada da Colina, em Uberlândia — inclusive pra quem usa caneta (GLP-1) ou vai fazer cirurgia plástica.</p>
+      <a class="btn" href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20Vi%20seu%20site%20e%20quero%20saber%20como%20funciona%20o%20acompanhamento." id="cta-hero">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
         Conversar com a Mayara
       </a>
+      <p class="onde">Consultório na Av. dos Vinhedos, 21 · Morada da Colina</p>
     </div>
   </div>
 </section>
 
-<section id="avaliacoes">
-  <div class="container">
-    <div class="sec-head">
-      <span class="eyebrow">Avaliações 5,0 ★ no Google</span>
-      <h2>O que minhas pacientes contam da jornada</h2>
-      <p>Relatos reais de quem transformou saúde, autoestima e relação com os alimentos em Uberlândia.</p>
-    </div>
-
-    <div class="reviews-grid">
-      <article class="rev">
-        <div class="stars">★★★★★</div>
-        <p>“Ela me trouxe de volta a autoestima e amor pelos alimentos saudáveis e pelo meu corpo. Eu saí de um corpo inflamado pra um corpo que gosta de comer bem. Não teve um dia que precisei dela e ela não me atendeu.”</p>
-        <div class="rev-foot">
-          <strong>Marcela Fonseca</strong>
-          <span>Google • 5/5</span>
-        </div>
-      </article>
-
-      <article class="rev">
-        <div class="stars">★★★★★</div>
-        <p>“Atendimento maravilhoso! Ela é zero terrorista nutricional: extremamente acolhedora, sensata e muito competente. Atende de forma humana, explica tudo com muita clareza e a gente sai se sentindo cuidada e motivada.”</p>
-        <div class="rev-foot">
-          <strong>Caroline De Abreu</strong>
-          <span>Google • 5/5</span>
-        </div>
-      </article>
-
-      <article class="rev">
-        <div class="stars">★★★★★</div>
-        <p>“A Mayara é uma profissional excepcional! Muito atenciosa, cuidadosa e preocupada não apenas com a nossa saúde física, mas também emocional! Fez uma diferença gigantesca na minha vida.”</p>
-        <div class="rev-foot">
-          <strong>Maria Luiza Medeiros</strong>
-          <span>Google • 5/5</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="agendar" class="contact-sec">
-  <div class="container contact-grid">
-    <div class="form-box">
-      <h3>Agende sua consulta</h3>
-      <p>Escolha seu objetivo principal e envie direto para o WhatsApp para vermos os horários da semana.</p>
-      <form id="agendaForm">
-        <div class="field">
-          <label for="obj">Objetivo principal</label>
-          <select id="obj">
-            <option value="Emagrecimento sem restrição">Emagrecimento sem restrição</option>
-            <option value="Acompanhamento para uso de GLP-1">Acompanhamento para uso de GLP-1</option>
-            <option value="Pré e Pós-Cirurgia Plástica">Pré e Pós-Cirurgia Plástica</option>
-            <option value="Reeducação alimentar e saúde">Reeducação alimentar e saúde</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="turno">Preferência de horário (Seg a Sex, 09h às 19h)</label>
-          <input id="turno" type="text" placeholder="Ex.: Manhã ou final da tarde" />
-        </div>
-        <div class="field">
-          <label for="nome">Seu nome</label>
-          <input id="nome" type="text" placeholder="Como posso te chamar?" />
-        </div>
-        <button type="submit" class="btn btn-primary" style="width:100%">Solicitar horário no WhatsApp</button>
-      </form>
-    </div>
-
-    <div class="loc-panel">
-      <h3>Consultório em Uberlândia</h3>
-      <div class="loc-item">
-        <small>Endereço</small>
-        Av. dos Vinhedos, 21 — Morada da Colina<br />Uberlândia - MG, 38411-159
+<section class="conversa">
+  <div class="wrap">
+    <h2>Qual dessas frases parece com você?</h2>
+    <p class="dica">Toque na sua. Ela já vai escrita pro WhatsApp da Mayara — você só aperta enviar.</p>
+    <div class="chat">
+      <div class="par">
+        <a class="bolha bolha-eu" href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20Comecei%20a%20caneta%20(GLP-1)%20e%20tenho%20medo%20de%20perder%20m%C3%BAsculo.">“Comecei a caneta e tenho medo de perder músculo.”</a>
+        <div class="bolha bolha-ela"><small>Mayara</small>A caneta tira a fome, mas não escolhe o que você perde. O plano é pra emagrecer preservando massa magra e com menos enjoo no caminho.</div>
       </div>
-      <div class="loc-item">
-        <small>Horário de atendimento</small>
-        Segunda a sexta-feira: 09:00 às 19:00
+      <div class="par">
+        <a class="bolha bolha-eu" href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20Vou%20fazer%20uma%20cirurgia%20pl%C3%A1stica%20e%20quero%20me%20preparar.">“Vou fazer uma plástica e quero me preparar.”</a>
+        <div class="bolha bolha-ela"><small>Mayara</small>O corpo chega mais forte na cirurgia e se recupera melhor depois. Cuidamos do pré e do pós, com foco em cicatrização e imunidade.</div>
       </div>
-      <div class="loc-item">
-        <small>WhatsApp &amp; Instagram</small>
-        (34) 99108-5276 • @mayaramalaquias.nutri
-      </div>
-      <div style="margin-top:22px">
-        <a class="btn btn-outline" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Gostaria%20de%20agendar%20uma%20consulta%20no%20Morada%20da%20Colina.">
-          Chamar direto no WhatsApp
-        </a>
+      <div class="par">
+        <a class="bolha bolha-eu" href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20J%C3%A1%20fiz%20todas%20as%20dietas.%20Quero%20emagrecer%20sem%20passar%20fome.">“Já fiz todas as dietas. Quero emagrecer sem passar fome.”</a>
+        <div class="bolha bolha-ela"><small>Mayara</small>Sem lista de proibidos. A gente monta uma alimentação que cabe na sua rotina, no seu paladar e na sua vida social — e que dá pra manter.</div>
       </div>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="container">
-    Mayara Malaquias Nutricionista • Av. dos Vinhedos, 21 - Morada da Colina, Uberlândia - MG • (34) 99108-5276
+<section class="historia">
+  <div class="wrap">
+    <div class="numero"><span>−</span>53<span style="font-size:.4em;-webkit-text-stroke:0;color:var(--azul)">kg</span></div>
+    <div>
+      <h2>“Sou meu melhor caso.”</h2>
+      <p>Antes de atender alguém, eu passei pelo mesmo caminho: a relação difícil com o espelho, as dietas que não duravam, a culpa depois de comer. Perdi 53 kg sem viver de proibição — e é isso que levo pro consultório.</p>
+      <p>Comigo você não recebe uma folha de dieta e some. A gente ajusta junto, semana a semana, até comer bem virar costume.</p>
+    </div>
   </div>
-</footer>
+</section>
 
-<a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/5534991085276?text=Ol%C3%A1%2C%20Mayara!%20Quero%20agendar%20uma%20consulta.">
-  Agendar no WhatsApp
-</a>
+<section class="fotos">
+  <div class="wrap">
+    <h2>Por dentro do consultório</h2>
+    <div class="fita">
+      <figure><img src="img/espelho.jpg" alt="Recepção do consultório com jardim vertical" loading="lazy"><figcaption>A recepção, no Morada da Colina</figcaption></figure>
+      <figure><img src="img/mesa.jpg" alt="Mayara explicando o plano alimentar na mesa do consultório" loading="lazy"><figcaption>Tudo explicado sem pressa</figcaption></figure>
+      <figure><img src="img/comendo.jpg" alt="Mayara comendo um lanche" loading="lazy"><figcaption>Comer bem também é gostoso</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="vozes">
+  <div class="wrap">
+    <h2>O que as pacientes contam</h2>
+    <p class="nota">Avaliações públicas no Google · nota 5,0</p>
+    <div class="lista-vozes">
+      <blockquote><p>“Eu saí de um corpo inflamado pra um corpo que gosta de comer bem. Não teve um dia que precisei dela e ela não me atendeu.”</p><cite>Marcela Fonseca</cite></blockquote>
+      <blockquote><p>“Ela é zero terrorista nutricional: extremamente acolhedora, sensata e muito competente.”</p><cite>Caroline De Abreu</cite></blockquote>
+      <blockquote><p>“Preocupada não apenas com a nossa saúde física, mas também emocional! Fez uma diferença gigantesca na minha vida.”</p><cite>Maria Luiza Medeiros</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <h2>Vamos começar <em>pela sua rotina?</em></h2>
+    <a class="btn" href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20Quero%20agendar%20uma%20consulta.">Agendar pelo WhatsApp</a>
+    <div class="dados">
+      <div><b>Consultório</b>Av. dos Vinhedos, 21 — Morada da Colina<br>Uberlândia - MG</div>
+      <div><b>Atendimento</b>Segunda a sexta, das 9h às 19h</div>
+      <div><b>Contato</b><a href="https://wa.me/5534991085276">(34) 99108-5276</a><br><a href="https://www.instagram.com/mayaramalaquias.nutri/">@mayaramalaquias.nutri</a></div>
+    </div>
+    <p class="rodape">Prévia de site feita pela RUNA com as informações e fotos públicas da Mayara.</p>
+  </div>
+</section>
+
+<div class="barra" id="barra"><span>Mayara Malaquias<br>Nutricionista</span><a href="https://wa.me/5534991085276?text=Oi%2C%20Mayara!%20Quero%20agendar%20uma%20consulta.">Agendar</a></div>
 
 <script>
-document.getElementById('agendaForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  const obj = document.getElementById('obj').value;
-  const turno = document.getElementById('turno').value.trim();
-  const nome = document.getElementById('nome').value.trim();
-  let msg = `Olá, Mayara!${nome ? ' Sou ' + nome + '.' : ''} Gostaria de agendar consulta com foco em *${obj}*`;
-  if (turno) msg += ` (preferência: ${turno})`;
-  msg += '.';
-  window.open('https://wa.me/5534991085276?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-});
+const barra=document.getElementById('barra'),cta=document.getElementById('cta-hero'),fim=document.getElementById('contato');
+function atualiza(){const r1=cta.getBoundingClientRect(),r2=fim.getBoundingClientRect();barra.classList.toggle('on',r1.bottom<0&&r2.top>innerHeight*.6)}
+addEventListener('scroll',atualiza,{passive:true});atualiza();
 </script>
-
 </body>
 </html>
